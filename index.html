@@ -1,0 +1,1595 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RH+ Servicios · Servicios Generales en Bahía Blanca</title>
+<meta name="description" content="Presupuestos sin cargo, inicio en 48 hs, precio cerrado y especialistas verificados en Bahía Blanca y alrededores. Electricidad, plomería, gas, albañilería, pintura, aire acondicionado y más.">
+<meta property="og:title" content="RH+ Servicios · Servicios Generales · Confianza y Calidad">
+<meta property="og:description" content="No esperes más, pedí presupuesto sin cargo para tu obra o servicio. Inicio en 48 hs y trabajos con garantía.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0B3568">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   PALETA 60-30-10 — OPCIÓN 1 (Claro / Confianza Profesional)
+   Control estético centralizado en CSS
+   ============================================================ */
+:root{
+  /* 60% Dominante (Lienzo y calma visual) */
+  --bg-dominante-60:#F6F9FC;
+  --bg-card:#FFFFFF;
+
+  /* 30% Estructural (Jerarquía, autoridad y orden RH+) */
+  --surface-estructural-30:#0B3568;
+  --brand-blue-2:#0F5298;
+  --brand-ice:#E8F0FA;
+  --text-principal:#10223D;
+  --text-muted:#516582;
+  --line:#DCE6F2;
+
+  /* 10% Acento de Conversión (Puntero láser — exclusivo CTAs) */
+  --cta-acento-10:#C81E2B;
+  --cta-hover:#A61622;
+  --cta-texto:#FFFFFF;
+
+  /* Auxiliar funcional (solo WhatsApp y confirmaciones) */
+  --wa:#25D366;
+  --wa-dark:#1CA952;
+  --ok:#168A4B;
+
+  --r:18px;
+  --shadow:0 10px 30px rgba(11,53,104,.08);
+  --shadow-lg:0 18px 42px rgba(11,53,104,.14);
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
+  background:var(--bg-dominante-60);
+  color:var(--text-principal);
+  line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+  padding-bottom:74px;
+}
+@media(min-width:760px){body{padding-bottom:0}}
+h1,h2,h3,.display{
+  font-family:'Barlow Condensed',Impact,sans-serif;
+  font-weight:800;
+  letter-spacing:.3px;
+  line-height:1.05;
+}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+
+/* Barra superior de confianza */
+.topbar{
+  background:#072448;
+  color:#E7F0FA;
+  font-size:12.5px;
+  font-weight:600;
+  text-align:center;
+  padding:8px 14px;
+  letter-spacing:.2px;
+}
+
+/* Header sticky */
+header{
+  position:sticky;top:0;z-index:40;
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:14px;padding:10px 0;
+}
+.brand{
+  display:flex;align-items:center;gap:11px;text-decoration:none;
+  min-width:0;
+}
+.brand-mark{
+  width:46px;height:46px;border-radius:12px;flex:none;
+  background:linear-gradient(135deg,var(--surface-estructural-30) 0%,var(--brand-blue-2) 72%,var(--cta-acento-10) 100%);
+  color:#fff;display:grid;place-items:center;
+  font-family:'Barlow Condensed';font-weight:800;font-size:24px;letter-spacing:-.5px;
+  box-shadow:0 6px 14px rgba(11,53,104,.22);
+}
+.brand-txt{min-width:0}
+.brand-txt .t1{
+  display:block;font-family:'Barlow Condensed';font-weight:800;
+  font-size:25px;color:var(--surface-estructural-30);line-height:.95;
+}
+.brand-txt .t2{
+  display:block;font-size:9px;font-weight:700;letter-spacing:1.4px;
+  color:var(--text-muted);text-transform:uppercase;margin-top:2px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:210px;
+}
+nav.nav{display:none;gap:22px;align-items:center}
+nav.nav a{
+  text-decoration:none;font-weight:600;font-size:14px;color:var(--text-muted);
+  transition:color .15s;
+}
+nav.nav a:hover{color:var(--surface-estructural-30)}
+@media(min-width:900px){nav.nav{display:flex}}
+.head-actions{display:flex;align-items:center;gap:8px}
+
+/* Botones */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 20px;border-radius:999px;font-weight:700;font-size:14.5px;
+  text-decoration:none;transition:transform .15s,box-shadow .15s,background .15s,border-color .15s;
+  white-space:nowrap;
+}
+.btn:active{transform:scale(.97)}
+.btn.cta{
+  background:var(--cta-acento-10);color:var(--cta-texto);
+  box-shadow:0 8px 20px rgba(200,30,43,.28);
+}
+.btn.cta:hover{background:var(--cta-hover);transform:translateY(-1px)}
+.btn.wa{
+  background:var(--wa);color:#fff;
+  box-shadow:0 8px 18px rgba(37,211,102,.25);
+}
+.btn.wa:hover{background:var(--wa-dark);transform:translateY(-1px)}
+.btn.navy{background:var(--surface-estructural-30);color:#fff}
+.btn.navy:hover{background:#08274E}
+.btn.ghost{
+  background:#fff;color:var(--surface-estructural-30);
+  border:1.5px solid var(--line);
+}
+.btn.ghost:hover{border-color:var(--surface-estructural-30)}
+.btn.sm{padding:9px 15px;font-size:13.5px}
+.hide-xs{display:none}
+@media(min-width:520px){.hide-xs{display:inline}}
+
+/* Hero (identidad de ondas azul/rojo RH+) */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#07264D 0%,var(--surface-estructural-30) 56%,var(--brand-blue-2) 100%);
+  color:#fff;padding:38px 0 0;
+}
+.hero::before{
+  content:"";position:absolute;right:-140px;top:-110px;
+  width:620px;height:340px;border-radius:50%;
+  background:radial-gradient(ellipse at center,rgba(200,30,43,.58) 0%,rgba(200,30,43,.18) 52%,transparent 72%);
+  transform:rotate(-16deg);pointer-events:none;
+}
+.hero::after{
+  content:"";position:absolute;left:-160px;bottom:-180px;
+  width:520px;height:360px;border-radius:50%;
+  background:radial-gradient(circle,rgba(56,162,235,.28),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;gap:26px;align-items:center;
+  padding-bottom:34px;
+}
+@media(min-width:860px){
+  .hero{padding-top:54px}
+  .hero-grid{grid-template-columns:1.18fr .82fr;gap:38px;padding-bottom:44px}
+}
+.pill-tag{
+  display:inline-flex;align-items:center;gap:7px;
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.24);
+  padding:6px 13px;border-radius:999px;font-size:12.5px;font-weight:700;
+  width:max-content;max-width:100%;margin-bottom:14px;
+}
+.pill-tag .dot{width:8px;height:8px;border-radius:50%;background:var(--wa);box-shadow:0 0 0 4px rgba(37,211,102,.25)}
+.hero h1{
+  font-size:clamp(40px,7vw,68px);
+  text-transform:uppercase;margin-bottom:14px;
+  text-shadow:0 4px 18px rgba(0,0,0,.22);
+}
+.hero .lead{
+  font-size:clamp(15.5px,2.2vw,18px);
+  color:#DCE8F7;max-width:560px;margin-bottom:22px;
+}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:11px;margin-bottom:18px}
+.hero-phone{
+  display:inline-flex;align-items:center;gap:9px;
+  font-size:14.5px;font-weight:600;color:#DCE8F7;text-decoration:none;
+}
+.hero-phone strong{color:#fff;font-size:16px}
+
+/* Tarjeta visual derecha del Hero (soporta foto real desde Config o tarjeta de respaldo profesional) */
+.hero-card{
+  background:rgba(255,255,255,.10);
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:24px;padding:14px;
+  backdrop-filter:blur(8px);
+  box-shadow:0 22px 46px rgba(3,18,40,.35);
+}
+.hero-photo{
+  position:relative;border-radius:16px;overflow:hidden;
+  aspect-ratio:4/3;
+  background:linear-gradient(145deg,#0E3D75,#145DA0);
+  display:flex;align-items:center;justify-content:center;
+}
+.hero-photo img{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+}
+.hero-fallback{
+  padding:22px;text-align:center;color:#fff;display:flex;flex-direction:column;align-items:center;gap:10px;
+}
+.hero-fallback .big-emblem{
+  width:84px;height:84px;border-radius:22px;
+  background:linear-gradient(135deg,#fff 0%,#E8F0FA 100%);
+  color:var(--surface-estructural-30);
+  display:grid;place-items:center;
+  font-family:'Barlow Condensed';font-size:40px;font-weight:800;
+  box-shadow:0 12px 26px rgba(0,0,0,.25);
+}
+.hero-fallback p{font-size:13.5px;color:#DCE8F7;max-width:260px}
+.hero-metrics{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px;
+}
+.hero-metrics div{
+  background:rgba(7,36,72,.75);border:1px solid rgba(255,255,255,.14);
+  border-radius:14px;padding:10px 8px;text-align:center;
+}
+.hero-metrics b{
+  display:block;font-family:'Barlow Condensed';font-size:24px;line-height:1;color:#fff;
+}
+.hero-metrics small{font-size:11px;color:#C8DCF4;font-weight:600}
+
+/* Franja de 4 pilares de confianza */
+.trust-strip{
+  position:relative;z-index:3;
+  background:#fff;border-radius:20px 20px 0 0;
+  display:grid;grid-template-columns:repeat(2,1fr);
+  box-shadow:0 -8px 26px rgba(7,36,72,.14);
+  border-bottom:1px solid var(--line);
+}
+@media(min-width:760px){.trust-strip{grid-template-columns:repeat(4,1fr)}}
+.trust-item{
+  padding:16px 14px;display:flex;align-items:center;gap:11px;
+  border-right:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.trust-item:nth-child(2n){border-right:0}
+@media(min-width:760px){
+  .trust-item{border-bottom:0;border-right:1px solid var(--line)!important}
+  .trust-item:last-child{border-right:0!important}
+}
+.trust-ic{
+  width:40px;height:40px;border-radius:12px;flex:none;
+  background:var(--brand-ice);color:var(--surface-estructural-30);
+  display:grid;place-items:center;font-size:20px;
+}
+.trust-item b{display:block;font-size:13.5px;color:var(--surface-estructural-30);line-height:1.2}
+.trust-item span{display:block;font-size:12px;color:var(--text-muted);line-height:1.25}
+
+/* Banner de promoción / oferta limitada controlada desde Config */
+.promo{
+  margin:24px 0 6px;
+  background:linear-gradient(105deg,var(--surface-estructural-30) 0%,#124682 70%,#195BA6 100%);
+  color:#fff;border-radius:var(--r);padding:20px 22px;
+  display:grid;gap:16px;align-items:center;
+  box-shadow:var(--shadow);position:relative;overflow:hidden;
+  border-left:6px solid var(--cta-acento-10);
+}
+@media(min-width:780px){.promo{grid-template-columns:1fr auto;padding:22px 28px}}
+.promo-kicker{
+  display:inline-block;background:var(--cta-acento-10);color:#fff;
+  font-size:11px;font-weight:800;letter-spacing:.9px;text-transform:uppercase;
+  padding:4px 10px;border-radius:999px;margin-bottom:8px;
+}
+.promo h2{font-size:clamp(26px,4.5vw,36px);text-transform:uppercase;margin-bottom:4px}
+.promo p{font-size:14.5px;color:#DCE8F7;max-width:620px}
+.count{display:flex;gap:8px;flex-wrap:wrap}
+.count div{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.2);
+  border-radius:12px;padding:8px 10px;min-width:60px;text-align:center;
+}
+.count b{display:block;font-family:'Barlow Condensed';font-size:30px;line-height:1}
+.count small{font-size:10.5px;letter-spacing:.6px;text-transform:uppercase;color:#DCE8F7}
+
+/* Secciones generales */
+section.block{padding:46px 0}
+.sec-head{margin-bottom:24px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px}
+.sec-eyebrow{
+  display:inline-block;font-size:12px;font-weight:800;letter-spacing:1.2px;
+  text-transform:uppercase;color:var(--brand-blue-2);margin-bottom:6px;
+}
+.sec-head h2{
+  font-size:clamp(32px,5.5vw,46px);text-transform:uppercase;color:var(--surface-estructural-30);
+}
+.sec-head p{color:var(--text-muted);max-width:560px;font-size:15px}
+
+/* Filtros y búsqueda de servicios */
+.srv-controls{
+  display:grid;gap:12px;margin-bottom:20px;
+}
+@media(min-width:760px){
+  .srv-controls{grid-template-columns:1fr auto;align-items:center}
+}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.chips::-webkit-scrollbar{display:none}
+.chip{
+  flex:none;padding:9px 16px;border-radius:999px;
+  background:#fff;border:1.5px solid var(--line);
+  font-weight:700;font-size:13.5px;color:var(--text-muted);
+  transition:.15s;white-space:nowrap;
+}
+.chip:hover{border-color:var(--brand-blue-2);color:var(--surface-estructural-30)}
+.chip.on{background:var(--surface-estructural-30);border-color:var(--surface-estructural-30);color:#fff}
+.search-box{position:relative;min-width:240px}
+.search-box input{
+  width:100%;padding:10px 14px 10px 38px;border-radius:999px;
+  border:1.5px solid var(--line);background:#fff;outline:none;font-size:14px;
+}
+.search-box input:focus{border-color:var(--brand-blue-2)}
+.search-box span{position:absolute;left:13px;top:50%;transform:translateY(-50%);opacity:.55}
+
+/* Grilla de servicios */
+.srv-grid{
+  display:grid;grid-template-columns:1fr;gap:14px;
+}
+@media(min-width:600px){.srv-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:980px){.srv-grid{grid-template-columns:repeat(3,1fr);gap:18px}}
+.srv-card{
+  background:var(--bg-card);border:1px solid var(--line);border-radius:var(--r);
+  overflow:hidden;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.srv-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#BFD3EA}
+.srv-top{
+  position:relative;padding:18px 18px 0;display:flex;align-items:flex-start;justify-content:space-between;gap:10px;
+}
+.srv-thumb{
+  position:relative;aspect-ratio:16/9;background:var(--brand-ice);overflow:hidden;cursor:pointer;
+}
+.srv-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.srv-card:hover .srv-thumb img{transform:scale(1.05)}
+.srv-ic{
+  width:50px;height:50px;border-radius:14px;
+  background:var(--brand-ice);color:var(--surface-estructural-30);
+  display:grid;place-items:center;font-size:26px;flex:none;
+}
+.srv-badge{
+  font-size:11px;font-weight:700;padding:4px 10px;border-radius:999px;
+  background:var(--brand-ice);color:var(--surface-estructural-30);
+}
+.srv-badge.hot{background:#FDECEF;color:var(--cta-acento-10)}
+.srv-body{padding:14px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.srv-rubro{font-size:11px;font-weight:800;letter-spacing:.9px;text-transform:uppercase;color:var(--brand-blue-2)}
+.srv-body h3{font-family:'Plus Jakarta Sans';font-size:17.5px;font-weight:800;color:var(--surface-estructural-30);line-height:1.25}
+.srv-body p{font-size:13.8px;color:var(--text-muted);flex:1}
+.srv-actions{display:flex;gap:8px;margin-top:8px}
+.srv-actions .btn{flex:1;padding:9px 12px;font-size:13.5px}
+
+/* Cómo trabajamos + Seguridad en el hogar */
+.how-wrap{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps{display:grid;gap:16px;margin-bottom:26px}
+@media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{
+  background:var(--bg-dominante-60);border:1px solid var(--line);
+  border-radius:var(--r);padding:22px;position:relative;
+}
+.step-num{
+  width:38px;height:38px;border-radius:12px;
+  background:var(--surface-estructural-30);color:#fff;
+  font-family:'Barlow Condensed';font-size:22px;font-weight:800;
+  display:grid;place-items:center;margin-bottom:12px;
+}
+.step h3{font-size:24px;text-transform:uppercase;color:var(--surface-estructural-30);margin-bottom:6px}
+.step p{font-size:14px;color:var(--text-muted)}
+
+.security-box{
+  background:linear-gradient(120deg,var(--brand-ice) 0%,#F3F8FE 100%);
+  border:1.5px solid #C8DCF2;border-radius:20px;padding:24px;
+  display:grid;gap:18px;align-items:center;
+}
+@media(min-width:780px){.security-box{grid-template-columns:auto 1fr auto;padding:26px 30px}}
+.sec-shield{
+  width:64px;height:64px;border-radius:18px;
+  background:var(--surface-estructural-30);color:#fff;
+  display:grid;place-items:center;font-size:32px;
+  box-shadow:0 10px 20px rgba(11,53,104,.22);
+}
+.security-box h3{font-size:28px;text-transform:uppercase;color:var(--surface-estructural-30);margin-bottom:5px}
+.security-box p{font-size:14.5px;color:#284166;max-width:650px}
+
+/* Cotizador interactivo (Generador de pedido de presupuesto por WhatsApp) */
+.quote-section{
+  background:linear-gradient(160deg,#082850 0%,var(--surface-estructural-30) 100%);
+  color:#fff;
+}
+.quote-section .sec-eyebrow{color:#8DC2F8}
+.quote-section .sec-head h2{color:#fff}
+.quote-section .sec-head p{color:#CFE0F5}
+.quote-grid{display:grid;gap:22px;align-items:start}
+@media(min-width:860px){.quote-grid{grid-template-columns:1.25fr .75fr}}
+.quote-card{
+  background:#fff;color:var(--text-principal);
+  border-radius:22px;padding:22px;box-shadow:0 22px 46px rgba(3,16,38,.35);
+  display:grid;gap:16px;
+}
+@media(min-width:600px){.quote-card{padding:28px}}
+.field label.flbl{
+  display:block;font-weight:700;font-size:13.5px;color:var(--surface-estructural-30);margin-bottom:7px;
+}
+.srv-picker{display:flex;flex-wrap:wrap;gap:7px}
+.pick-pill{
+  padding:8px 13px;border-radius:999px;border:1.5px solid var(--line);
+  background:var(--bg-dominante-60);font-size:13px;font-weight:700;color:var(--text-muted);
+  transition:.15s;
+}
+.pick-pill:hover{border-color:var(--brand-blue-2);color:var(--surface-estructural-30)}
+.pick-pill.on{
+  background:var(--surface-estructural-30);border-color:var(--surface-estructural-30);color:#fff;
+}
+.f-row{display:grid;gap:12px}
+@media(min-width:600px){.f-row{grid-template-columns:1fr 1fr}}
+.field input,.field select,.field textarea{
+  width:100%;padding:11px 14px;border-radius:12px;
+  border:1.5px solid var(--line);background:var(--bg-dominante-60);
+  font-size:14.5px;outline:none;transition:border-color .15s,background .15s;
+}
+.field input:focus,.field select:focus,.field textarea:focus{
+  border-color:var(--brand-blue-2);background:#fff;
+}
+.field textarea{min-height:84px;resize:vertical}
+.urg-group{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.urg-btn{
+  padding:10px 8px;border-radius:12px;border:1.5px solid var(--line);
+  background:var(--bg-dominante-60);font-size:12.5px;font-weight:700;text-align:center;
+  color:var(--text-muted);transition:.15s;
+}
+.urg-btn.on{border-color:var(--cta-acento-10);background:#FDECEF;color:var(--cta-acento-10)}
+
+.quote-side{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);
+  border-radius:22px;padding:22px;display:grid;gap:14px;
+}
+.quote-side h3{font-size:26px;text-transform:uppercase;color:#fff}
+.preview-box{
+  background:#E5F8EC;color:#0F3B20;border-radius:14px;padding:14px;
+  font-size:13.2px;white-space:pre-line;line-height:1.45;
+  border-left:4px solid var(--wa);
+}
+.quote-checks{list-style:none;display:grid;gap:8px;font-size:13.5px;color:#DCE8F7}
+.quote-checks li{display:flex;align-items:center;gap:8px}
+
+/* Galería de trabajos realizados */
+.work-grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:680px){.work-grid{grid-template-columns:repeat(3,1fr)}}
+.work-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--r);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  cursor:pointer;transition:transform .2s,box-shadow .2s;
+}
+.work-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.work-img{
+  position:relative;aspect-ratio:4/3;
+  background:linear-gradient(135deg,#DCE9F7,#C5DAF2);
+  display:grid;place-items:center;color:var(--surface-estructural-30);
+  overflow:hidden;
+}
+.work-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.work-card:hover .work-img img{transform:scale(1.05)}
+.work-placeholder{text-align:center;padding:16px;font-size:13px;font-weight:700;color:var(--brand-blue-2)}
+.work-placeholder span{display:block;font-size:38px;margin-bottom:4px}
+.work-tag{
+  position:absolute;left:10px;top:10px;z-index:2;
+  background:rgba(11,53,104,.88);color:#fff;font-size:11px;font-weight:700;
+  padding:4px 10px;border-radius:999px;
+}
+.work-body{padding:15px 16px 18px;display:flex;flex-direction:column;gap:5px;flex:1}
+.work-zone{font-size:12px;font-weight:700;color:var(--brand-blue-2)}
+.work-body h3{font-family:'Plus Jakarta Sans';font-size:16px;font-weight:800;color:var(--surface-estructural-30)}
+.work-body p{font-size:13.5px;color:var(--text-muted)}
+
+/* Testimonios */
+.rev-grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:720px){.rev-grid{grid-template-columns:repeat(3,1fr)}}
+.rev-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--r);
+  padding:20px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px;
+}
+.stars{color:#F59E0B;font-size:16px;letter-spacing:2px}
+.rev-card p{font-size:14px;color:var(--text-principal);flex:1}
+.rev-author{border-top:1px solid var(--line);padding-top:10px}
+.rev-author b{display:block;font-size:14px;color:var(--surface-estructural-30)}
+.rev-author small{font-size:12px;color:var(--text-muted)}
+
+/* FAQ */
+.faq-list{display:grid;gap:10px;max-width:860px}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;padding:16px 18px;
+  display:flex;justify-content:space-between;align-items:center;gap:12px;
+  font-weight:700;font-size:15px;color:var(--surface-estructural-30);
+}
+.faq-q i{font-style:normal;font-size:20px;color:var(--brand-blue-2);transition:transform .2s}
+.faq-item.open .faq-q i{transform:rotate(45deg);color:var(--cta-acento-10)}
+.faq-a{
+  display:none;padding:0 18px 16px;font-size:14.2px;color:var(--text-muted);
+  border-top:1px solid #EEF3F9;padding-top:12px;
+}
+.faq-item.open .faq-a{display:block}
+
+/* Modal */
+.ov{
+  position:fixed;inset:0;background:rgba(7,36,72,.62);backdrop-filter:blur(3px);
+  z-index:60;opacity:0;pointer-events:none;transition:opacity .22s;
+  display:grid;place-items:end center;padding:0;
+}
+.ov.open{opacity:1;pointer-events:auto}
+@media(min-width:720px){.ov{place-items:center;padding:20px}}
+.modal{
+  background:#fff;width:100%;max-width:600px;max-height:90vh;overflow:auto;
+  border-radius:24px 24px 0 0;position:relative;
+  transform:translateY(34px);transition:transform .26s cubic-bezier(.2,.9,.3,1);
+}
+.ov.open .modal{transform:none}
+@media(min-width:720px){.modal{border-radius:24px}}
+.m-close{
+  position:absolute;right:14px;top:14px;z-index:4;
+  width:38px;height:38px;border-radius:50%;
+  background:#fff;color:var(--surface-estructural-30);
+  box-shadow:0 3px 12px rgba(0,0,0,.18);font-size:18px;font-weight:700;
+}
+.m-hero{aspect-ratio:16/9;background:var(--brand-ice);position:relative;overflow:hidden;display:grid;place-items:center;font-size:64px}
+.m-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.m-body{padding:22px;display:grid;gap:12px}
+.m-body h3{font-size:32px;text-transform:uppercase;color:var(--surface-estructural-30)}
+.m-body p{font-size:14.8px;color:var(--text-muted)}
+.m-guar{
+  background:var(--brand-ice);border-radius:12px;padding:12px 14px;
+  font-size:13px;color:var(--surface-estructural-30);font-weight:600;
+}
+.m-acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.m-acts .btn{flex:1;min-width:170px}
+
+/* Footer */
+footer{
+  background:#072448;color:#C8DCF4;padding:42px 0 34px;
+}
+.ft-cols{display:grid;gap:24px}
+@media(min-width:760px){.ft-cols{grid-template-columns:1.35fr 1fr 1fr}}
+footer h3{color:#fff;font-size:26px;text-transform:uppercase;margin-bottom:8px}
+footer p{font-size:14px;line-height:1.6}
+.ft-links{display:flex;flex-direction:column;gap:8px}
+.ft-links a{color:#fff;text-decoration:none;font-weight:700;font-size:14px}
+.ft-links a:hover{color:#8DC2F8;text-decoration:underline}
+.ft-copy{
+  margin-top:26px;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);
+  font-size:12.5px;color:#93B0D4;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;
+}
+
+/* Botón flotante WhatsApp + barra móvil fija */
+.wafab{
+  position:fixed;right:16px;bottom:84px;z-index:45;
+  width:58px;height:58px;border-radius:50%;background:var(--wa);color:#fff;
+  display:grid;place-items:center;text-decoration:none;
+  box-shadow:0 8px 22px rgba(37,211,102,.48);
+  animation:pulse 2.4s infinite;
+}
+@media(min-width:760px){.wafab{bottom:20px}}
+@keyframes pulse{
+  0%{box-shadow:0 0 0 0 rgba(37,211,102,.52)}
+  70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}
+  100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}
+}
+.mob-bar{
+  position:fixed;left:0;right:0;bottom:0;z-index:44;
+  background:#fff;border-top:1px solid var(--line);
+  padding:10px 14px;display:grid;grid-template-columns:1fr 1fr;gap:10px;
+  box-shadow:0 -6px 20px rgba(11,53,104,.10);
+}
+@media(min-width:760px){.mob-bar{display:none}}
+.mob-bar .btn{padding:11px 10px;font-size:13.5px}
+
+/* Animación de entrada */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .45s ease,transform .45s ease}
+.reveal.in{opacity:1;transform:none}
+.toast{
+  position:fixed;left:50%;bottom:92px;transform:translate(-50%,16px);
+  background:var(--surface-estructural-30);color:#fff;
+  padding:10px 18px;border-radius:999px;font-size:13.5px;font-weight:700;
+  opacity:0;pointer-events:none;transition:.25s;z-index:70;white-space:nowrap;
+}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<div class="topbar" id="topbar">Presupuestos sin cargo · Atención profesional · Trabajos con garantía · Bahía Blanca y alrededores</div>
+
+<header>
+  <div class="wrap">
+    <div class="head">
+      <a class="brand" href="#inicio" aria-label="RH+ Servicios, inicio">
+        <span class="brand-mark">RH+</span>
+        <span class="brand-txt">
+          <span class="t1" id="hdName">RH+ SERVICIOS</span>
+          <span class="t2" id="hdSub">SERVICIOS GENERALES · CONFIANZA · CALIDAD</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#como-trabajamos">Cómo trabajamos</a>
+        <a href="#trabajos">Trabajos</a>
+        <a href="#preguntas">Preguntas</a>
+      </nav>
+      <div class="head-actions">
+        <a class="btn cta sm" href="#presupuesto">Pedir presupuesto</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="inicio">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="pill-tag"><span class="dot"></span> <span id="heroZone">Bahía Blanca y alrededores</span> · Staff verificado</span>
+          <h1 id="heroTitle">No esperes más, pedí presupuesto para tu obra o servicio.</h1>
+          <p class="lead" id="heroSub">Te enviamos un profesional sin cargo para cotizar. Si aceptás, en 48 hs. comienza un especialista verificado de nuestro staff con precio cerrado y garantía.</p>
+          <div class="hero-ctas">
+            <a class="btn cta" id="heroCta" href="#presupuesto">📋 Pedí tu presupuesto sin cargo</a>
+            <a class="btn wa" id="heroWa" href="#" target="_blank" rel="noopener">💬 Consultar por WhatsApp</a>
+          </div>
+          <a class="hero-phone" id="heroTel" href="tel:+5492914403367">📞 Atención directa: <strong id="heroTelTxt">291 440-3367</strong></a>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-photo" id="heroPhotoBox">
+            <div class="hero-fallback">
+              <div class="big-emblem">RH+</div>
+              <strong style="font-family:'Barlow Condensed';font-size:26px;letter-spacing:.5px;text-transform:uppercase">Especialistas de Confianza</strong>
+              <p>Todos los rubros para tu hogar, comercio u obra en un solo lugar.</p>
+            </div>
+          </div>
+          <div class="hero-metrics">
+            <div><b id="metricStart">48 HS.</b><small>Inicio de obra</small></div>
+            <div><b>$0</b><small>Presupuesto</small></div>
+            <div><b>100%</b><small>Precio cerrado</small></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="trust-strip">
+        <div class="trust-item"><span class="trust-ic">📋</span><div><b>Presupuesto sin cargo</b><span>Evaluación clara sin compromiso</span></div></div>
+        <div class="trust-item"><span class="trust-ic">⚡</span><div><b>Inicio en <span id="trustStart">48 HS.</span></b><span>Respuesta ágil y cumplimiento</span></div></div>
+        <div class="trust-item"><span class="trust-ic">🔒</span><div><b>Precio cerrado</b><span>Montos fijos sin sorpresas</span></div></div>
+        <div class="trust-item"><span class="trust-ic">🛡️</span><div><b>Personal verificado</b><span>Staff registrado y trabajos con garantía</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BANNER DE PROMOCIÓN CONTROLADO DESDE CONFIG -->
+  <div class="wrap">
+    <section class="promo reveal" id="promo" style="display:none">
+      <div>
+        <span class="promo-kicker">Oferta por tiempo limitado</span>
+        <h2 id="promoTitle">Promoción de Temporada</h2>
+        <p id="promoSub"></p>
+      </div>
+      <div class="count" id="count" aria-label="Cuenta regresiva">
+        <div><b id="cd">0</b><small>días</small></div>
+        <div><b id="ch">00</b><small>horas</small></div>
+        <div><b id="cm">00</b><small>min</small></div>
+        <div><b id="cs">00</b><small>seg</small></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- CATÁLOGO DE SERVICIOS -->
+  <section class="block" id="servicios">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-eyebrow">Soluciones integrales</span>
+          <h2>Servicios que ofrecemos</h2>
+          <p>Elegí uno o varios rubros. Coordinamos especialistas de cada área para resolver todo sin que pierdas tiempo buscando contactos sueltos.</p>
+        </div>
+        <span id="srvCount" style="font-size:13.5px;font-weight:700;color:var(--text-muted)"></span>
+      </div>
+
+      <div class="srv-controls">
+        <div class="chips" id="rubroChips" role="tablist" aria-label="Filtrar por rubro"></div>
+        <div class="search-box">
+          <span>🔎</span>
+          <input id="srvSearch" type="search" placeholder="Buscar: electricidad, gas, pintura…" aria-label="Buscar servicio">
+        </div>
+      </div>
+
+      <div class="srv-grid" id="srvGrid"></div>
+    </div>
+  </section>
+
+  <!-- CÓMO TRABAJAMOS + SEGURIDAD -->
+  <section class="block how-wrap" id="como-trabajamos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-eyebrow">Proceso claro y sin sorpresas</span>
+          <h2>¿Cómo contratás tu servicio?</h2>
+          <p>Un sistema ordenado para que sepas exactamente cuánto sale, quién ingresa a tu casa y cuándo queda terminado.</p>
+        </div>
+      </div>
+
+      <div class="steps">
+        <article class="step reveal">
+          <div class="step-num">1</div>
+          <h3>Pedís tu presupuesto</h3>
+          <p>Nos contás qué necesitás por WhatsApp o desde el cotizador de abajo. Coordinamos la visita técnica sin cargo.</p>
+        </article>
+        <article class="step reveal">
+          <div class="step-num">2</div>
+          <h3>Precio cerrado de antemano</h3>
+          <p>Un profesional evalúa el trabajo y te pasa el costo exacto. Los montos se fijan antes de empezar, sin modificaciones sorpresa.</p>
+        </article>
+        <article class="step reveal">
+          <div class="step-num">3</div>
+          <h3>Inicio en <span id="stepStart">48 HS.</span> con garantía</h3>
+          <p>Si estás de acuerdo, en 48 hs. comienza un especialista de nuestro staff cumpliendo los plazos previstos y con garantía.</p>
+        </article>
+      </div>
+
+      <div class="security-box reveal">
+        <div class="sec-shield">🛡️</div>
+        <div>
+          <h3>Seguridad garantizada en tu hogar</h3>
+          <p><strong>RH+ Servicios</strong> cuenta con todos los datos personales registrados de cada especialista contratado para nuestras obras y servicios, brindándote tranquilidad y respaldo sobre las personas que trabajan en tu casa o comercio.</p>
+        </div>
+        <a class="btn cta" href="#presupuesto">Solicitar visita sin cargo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- COTIZADOR INTERACTIVO -->
+  <section class="block quote-section" id="presupuesto">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-eyebrow">Presupuesto sin cargo</span>
+          <h2>Armá tu solicitud en 30 segundos</h2>
+          <p>Marcá lo que necesitás y se arma el mensaje completo para enviarnos directo por WhatsApp y coordinar la visita.</p>
+        </div>
+      </div>
+
+      <div class="quote-grid">
+        <form class="quote-card" id="quoteForm" novalidate>
+          <div class="field">
+            <label class="flbl">1. ¿Qué servicio o rubro necesitás? (podés elegir varios)</label>
+            <div class="srv-picker" id="srvPicker"></div>
+          </div>
+
+          <div class="f-row">
+            <div class="field">
+              <label class="flbl" for="qProp">2. Tipo de lugar</label>
+              <select id="qProp">
+                <option value="Casa particular">Casa particular</option>
+                <option value="Departamento">Departamento</option>
+                <option value="Comercio / Local">Comercio / Local</option>
+                <option value="Consorcio / Edificio">Consorcio / Edificio</option>
+                <option value="Obra / Terreno">Obra / Terreno</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="flbl" for="qZone">3. Barrio o localidad</label>
+              <input id="qZone" type="text" placeholder="Ej: Centro, Villa Mitre, Universitario, White…">
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="flbl">4. ¿Con qué urgencia lo necesitás?</label>
+            <div class="urg-group" id="urgGroup">
+              <button type="button" class="urg-btn" data-urg="Urgencia (cuanto antes)">⚡ Urgencia</button>
+              <button type="button" class="urg-btn on" data-urg="Esta semana">📅 Esta semana</button>
+              <button type="button" class="urg-btn" data-urg="Planificando obra">📐 Planificando</button>
+            </div>
+          </div>
+
+          <div class="f-row">
+            <div class="field">
+              <label class="flbl" for="qName">5. Tu nombre (opcional)</label>
+              <input id="qName" type="text" placeholder="Ej: Juan Pérez">
+            </div>
+            <div class="field">
+              <label class="flbl" for="qTime">Horario cómodo para visita</label>
+              <select id="qTime">
+                <option value="A coordinar">A coordinar</option>
+                <option value="Por la mañana (8 a 13 hs)">Por la mañana (8 a 13 hs)</option>
+                <option value="Por la tarde (14 a 20 hs)">Por la tarde (14 a 20 hs)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="flbl" for="qDesc">6. Contanos brevemente qué trabajo hay que hacer</label>
+            <textarea id="qDesc" placeholder="Ej: Necesito cambiar el tablero eléctrico y revisar dos tomas en la cocina…"></textarea>
+          </div>
+
+          <button type="submit" class="btn cta" style="width:100%;padding:14px 20px;font-size:16px">
+            💬 Enviar pedido de presupuesto por WhatsApp
+          </button>
+        </form>
+
+        <aside class="quote-side">
+          <h3>Vista previa de tu mensaje</h3>
+          <div class="preview-box" id="waPreview"></div>
+          <ul class="quote-checks">
+            <li>✅ Presupuesto sin cargo ni compromiso</li>
+            <li>✅ Monto cerrado antes de comenzar</li>
+            <li>✅ Inicio en <span id="sideStart">48 HS.</span> una vez aprobado</li>
+            <li>✅ Especialistas verificados y con garantía</li>
+          </ul>
+          <a class="btn wa" id="directWaBtn" href="#" target="_blank" rel="noopener" style="width:100%">💬 Abrir WhatsApp ahora</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRABAJOS REALIZADOS -->
+  <section class="block" id="trabajos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-eyebrow">Resultados reales</span>
+          <h2>Trabajos realizados</h2>
+          <p>Obras y servicios terminados en <span id="workZoneTxt">Bahía Blanca y alrededores</span> con terminaciones prolijas y garantía.</p>
+        </div>
+      </div>
+      <div class="work-grid" id="workGrid"></div>
+    </div>
+  </section>
+
+  <!-- RESEÑAS -->
+  <section class="block how-wrap" id="resenas">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-eyebrow">Clientes satisfechos</span>
+          <h2>Qué dicen quienes ya nos contrataron</h2>
+        </div>
+      </div>
+      <div class="rev-grid" id="revGrid"></div>
+    </div>
+  </section>
+
+  <!-- PREGUNTAS FRECUENTES -->
+  <section class="block" id="preguntas">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-eyebrow">Despejá tus dudas</span>
+          <h2>Preguntas frecuentes</h2>
+        </div>
+      </div>
+      <div class="faq-list" id="faqList"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ft-cols">
+      <div>
+        <h3 id="ftName">RH+ SERVICIOS</h3>
+        <p id="ftSub">Servicios Generales · Confianza · Calidad.</p>
+        <p id="ftMeta" style="margin-top:10px;opacity:.9"></p>
+      </div>
+      <div>
+        <h3>Contacto directo</h3>
+        <div class="ft-links" id="ftContact"></div>
+      </div>
+      <div>
+        <h3>Compromiso RH+</h3>
+        <p>Presupuestos sin cargo.<br>Montos fijados de antemano sin sorpresas.<br>Especialistas verificados y trabajos con garantía.</p>
+      </div>
+    </div>
+    <div class="ft-copy">
+      <span id="ftCopy">© RH+ SERVICIOS · Todos los derechos reservados.</span>
+      <span id="ftZone">Bahía Blanca y alrededores</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Botón flotante WhatsApp -->
+<a class="wafab" id="fabWa" href="#" target="_blank" rel="noopener" aria-label="Consultar por WhatsApp">
+  <span style="font-size:28px;line-height:1" aria-hidden="true">💬</span>
+</a>
+
+<!-- Barra fija móvil -->
+<div class="mob-bar">
+  <a class="btn cta" href="#presupuesto">📋 Presupuesto</a>
+  <a class="btn wa" id="mobWa" href="#" target="_blank" rel="noopener">💬 WhatsApp</a>
+</div>
+
+<!-- Modal genérico (Detalle de servicio / Foto de trabajo) -->
+<div class="ov" id="ovModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Detalle">
+    <button class="m-close" id="mClose" aria-label="Cerrar">✕</button>
+    <div id="mContent"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+/* ============================================================
+   CONFIGURACIÓN — PEGAR ACÁ LOS LINKS CSV DEL GOOGLE SHEET
+   (Archivo > Compartir > Publicar en la web > elegir pestaña > .csv)
+   ============================================================ */
+const CONFIG = {
+  serviciosCsvUrl: "",   // Pestaña "Servicios"
+  configCsvUrl: "",      // Pestaña "Config"
+  trabajosCsvUrl: "",    // Pestaña "Trabajos"
+  resenasFaqCsvUrl: "",  // Pestaña "Resenas_y_FAQ"
+
+  // Valores de respaldo (se sobrescriben automáticamente al conectar la pestaña "Config")
+  nombre_tienda: "RH+ SERVICIOS",
+  subtitulo_marca: "SERVICIOS GENERALES · CONFIANZA · CALIDAD",
+  whatsapp: "5492914403367",
+  telefono: "291 440-3367",
+  email: "",
+  facebook: "",
+  instagram: "",
+  zona_cobertura: "Bahía Blanca y alrededores",
+  horarios: "Lunes a Sábado de 8 a 20 hs",
+  topbar_texto: "Presupuestos sin cargo · Atención profesional · Trabajos con garantía · Bahía Blanca y alrededores",
+  hero_titulo: "No esperes más, pedí presupuesto para tu obra o servicio.",
+  hero_subtitulo: "Te enviamos un profesional sin cargo para cotizar. Si aceptás, en 48 hs. comienza un especialista verificado de nuestro staff con precio cerrado y garantía.",
+  hero_cta: "Pedí tu presupuesto sin cargo",
+  hero_imagen: "",
+  plazo_inicio: "48 HS.",
+  promo_activa: "SI",
+  promo_titulo: "Promoción de Temporada · Turnos Prioritarios",
+  promo_subtitulo: "Reservá tu visita técnica sin cargo esta semana para aire acondicionado, pintura o refacciones antes de las fiestas.",
+  promo_fecha_limite: "2026-12-24",
+  promo_hora_limite: "23:59",
+  promo_mostrar_contador: "SI"
+};
+
+const LIVE_CFG = { ...CONFIG };
+
+/* ============================================================
+   DATOS DE RESPALDO (idénticos al Google Sheet creado)
+   ============================================================ */
+const DEMO_SERVICIOS = [
+  {id:"1",nombre:"Electricidad",rubro:"Instalaciones",descripcion_corta:"Tableros, disyuntores, cableado completo, iluminación y solución de cortocircuitos.",detalle_completo:"Diagnóstico y reparación de fallas eléctricas, armado y recambio de tableros, colocación de disyuntores y térmicas, tendido de circuitos nuevos, luminarias LED y mantenimiento domiciliario o comercial.",icono:"⚡",etiqueta:"Urgencias y obras",imagen:"",destacado:"SI",activo:"SI"},
+  {id:"2",nombre:"Plomería",rubro:"Instalaciones",descripcion_corta:"Pérdidas, cañerías de agua fría/caliente, griferías, tanques y desagües.",detalle_completo:"Reparación de filtraciones y pérdidas, instalación y recambio de cañerías en termofusión, griferías, sanitarios, bombas presurizadoras, flotantes y limpieza o recambio de tanques de agua.",icono:"🔧",etiqueta:"Presupuesto sin cargo",imagen:"",destacado:"SI",activo:"SI"},
+  {id:"3",nombre:"Gas",rubro:"Instalaciones",descripcion_corta:"Instalación y revisión de artefactos, cañerías, pérdidas y mantenimiento seguro.",detalle_completo:"Colocación y mantenimiento de cocinas, calefones, termotanques y estufas, control de tirajes, detección de pérdidas y adecuaciones generales priorizando la seguridad de tu hogar.",icono:"🔥",etiqueta:"Atención segura",imagen:"",destacado:"SI",activo:"SI"},
+  {id:"4",nombre:"Aire acondicionado",rubro:"Climatización",descripcion_corta:"Instalación, carga de gas, limpieza profunda y service de equipos split.",detalle_completo:"Instalación completa de aires acondicionados split, desinstalación por mudanza, limpieza de filtros y turbinas, control de presión y service preventivo para verano e invierno.",icono:"❄️",etiqueta:"Alta demanda",imagen:"",destacado:"SI",activo:"SI"},
+  {id:"5",nombre:"Albañilería",rubro:"Obra y Reformas",descripcion_corta:"Refacciones, revoques, carpetas, colocación de cerámicos, muros y ampliaciones.",detalle_completo:"Trabajos de albañilería en general: levantamiento de paredes, revoques finos y gruesos, contrapisos, carpetas, colocación de pisos y revestimientos cerámicos, refacción de baños y cocinas.",icono:"🧱",etiqueta:"Inicio en 48 hs",imagen:"",destacado:"SI",activo:"SI"},
+  {id:"6",nombre:"Pintura",rubro:"Exterior y Terminaciones",descripcion_corta:"Pintura interior y exterior, impermeabilización de frentes y renovación de ambientes.",detalle_completo:"Preparación de superficies, enduido, lijado y aplicación de látex interior, revestimientos exteriores, membranas líquidas, esmalte sintético en aberturas y renovación integral de viviendas o locales.",icono:"🎨",etiqueta:"Trabajos prolijos",imagen:"",destacado:"SI",activo:"SI"},
+  {id:"7",nombre:"Durlock",rubro:"Obra y Reformas",descripcion_corta:"Cielorrasos, tabiques divisorios, revestimientos antihumedad y muebles en seco.",detalle_completo:"Construcción en seco con placas de yeso: cielorrasos suspendidos, paredes divisorias, cajones para iluminación LED, aislación térmica y acústica, y placas antihumedad con terminación lista para pintar.",icono:"🏗️",etiqueta:"Obra limpia",imagen:"",destacado:"NO",activo:"SI"},
+  {id:"8",nombre:"Techistas",rubro:"Obra y Reformas",descripcion_corta:"Reparación de goteras, colocación de membranas, zinguería y techos completos.",detalle_completo:"Detección y sellado de filtraciones, colocación de membrana asfáltica o líquida, recambio de chapas, canaletas, babetas y mantenimiento preventivo de techos antes de lluvias.",icono:"🏠",etiqueta:"Con garantía",imagen:"",destacado:"NO",activo:"SI"},
+  {id:"9",nombre:"Calefacción",rubro:"Climatización",descripcion_corta:"Instalación y mantenimiento de estufas, calderas, radiadores y sistemas térmicos.",detalle_completo:"Puesta a punto antes del invierno, limpieza de quemadores, instalación de estufas y mantenimiento de sistemas de calefacción domiciliaria para asegurar rendimiento y seguridad.",icono:"🌡️",etiqueta:"Revisión integral",imagen:"",destacado:"NO",activo:"SI"},
+  {id:"10",nombre:"Instalación de electrodomésticos",rubro:"Instalaciones",descripcion_corta:"Lavarropas, lavavajillas, campanas extractoras, hornos eléctricos y soportes de TV.",detalle_completo:"Conexión segura de electrodomésticos nuevos o usados, nivelación, desagües, tomas dedicadas, colocación de extractores de cocina y montaje firme de soportes y equipos.",icono:"🔌",etiqueta:"Instalación rápida",imagen:"",destacado:"NO",activo:"SI"},
+  {id:"11",nombre:"Carpintería a medida",rubro:"Exterior y Terminaciones",descripcion_corta:"Muebles de cocina, placares, estanterías, puertas y reparaciones en madera.",detalle_completo:"Diseño y fabricación de muebles a medida para cocina, baño y dormitorios, ajuste y colocación de puertas, cambio de bisagras, correderas y restauración de carpintería existente.",icono:"🪚",etiqueta:"A medida",imagen:"",destacado:"NO",activo:"SI"},
+  {id:"12",nombre:"Herrería",rubro:"Exterior y Terminaciones",descripcion_corta:"Rejas de seguridad, portones, pérgolas, parrillas y reparaciones con soldadura.",detalle_completo:"Fabricación y colocación de rejas, portones corredizos o levadizos, protecciones para ventanas, estructuras metálicas, parrillas y arreglos de herrería en domicilio.",icono:"🛠️",etiqueta:"Seguridad",imagen:"",destacado:"NO",activo:"SI"},
+  {id:"13",nombre:"Jardinería",rubro:"Exterior y Terminaciones",descripcion_corta:"Corte de césped, poda, desmalezamiento, limpieza de terrenos y mantenimiento.",detalle_completo:"Mantenimiento periódico o puntual de parques y jardines, poda de árboles y cercos vivos, limpieza integral de patios y puesta a punto de espacios verdes.",icono:"🌿",etiqueta:"Mantenimiento",imagen:"",destacado:"NO",activo:"SI"},
+  {id:"14",nombre:"Otros servicios generales",rubro:"Mantenimiento General",descripcion_corta:"¿Necesitás otro arreglo o una obra integral? Contanos y enviamos un especialista.",detalle_completo:"Coordinamos soluciones a medida para consorcios, comercios y viviendas particulares: arreglos múltiples en una sola visita, reformas integrales y mantenimiento preventivo.",icono:"✨",etiqueta:"A medida",imagen:"",destacado:"NO",activo:"SI"}
+];
+
+const DEMO_TRABAJOS = [
+  {id:"1",titulo:"Recambio completo de tablero eléctrico",rubro:"Electricidad",zona:"Barrio Universitario, Bahía Blanca",descripcion:"Renovación integral de tablero seccional con disyuntor diferencial, térmicas independientes y prueba de carga en domicilio.",imagen:"",activo:"SI"},
+  {id:"2",titulo:"Impermeabilización y pintura de frente",rubro:"Pintura",zona:"Villa Mitre, Bahía Blanca",descripcion:"Reparación de fisuras, sellado hidrófugo y dos manos de revestimiento exterior con terminación prolija en tiempo pactado.",imagen:"",activo:"SI"},
+  {id:"3",titulo:"Instalación de aire acondicionado split",rubro:"Aire acondicionado",zona:"Centro, Bahía Blanca",descripcion:"Colocación de unidad interior y exterior con ménsulas reforzadas, cañería de cobre y prueba de vacío en menos de 48 hs.",imagen:"",activo:"SI"}
+];
+
+const DEMO_RESENAS_FAQ = [
+  {tipo:"RESENA",titulo_o_nombre:"Mariana G.",subtitulo_o_zona:"Barrio Pacífico, Bahía Blanca",texto_o_respuesta:"Vinieron a presupuestar en el día, respetaron el precio exacto que acordamos y el electricista llegó puntual y súper prolijo. Da mucha tranquilidad saber quién entra a tu casa.",calificacion:"5",activo:"SI"},
+  {tipo:"RESENA",titulo_o_nombre:"Carlos R.",subtitulo_o_zona:"Villa Mitre, Bahía Blanca",texto_o_respuesta:"Necesitaba plomería y pintura en el baño y me resolvieron todo con el mismo equipo en menos de una semana. Excelente atención y garantía.",calificacion:"5",activo:"SI"},
+  {tipo:"RESENA",titulo_o_nombre:"Lucía M.",subtitulo_o_zona:"Centro, Bahía Blanca",texto_o_respuesta:"Instalaron el aire acondicionado en 48 horas tal como prometieron. Muy recomendables, cumplieron el plazo y dejaron todo limpio.",calificacion:"5",activo:"SI"},
+  {tipo:"FAQ",titulo_o_nombre:"¿El presupuesto realmente es sin cargo?",subtitulo_o_zona:"Costos",texto_o_respuesta:"Sí. Coordinamos la visita de un profesional para evaluar la obra o arreglo y pasarte el costo exacto sin compromiso ni cargo de visita dentro de Bahía Blanca.",calificacion:"",activo:"SI"},
+  {tipo:"FAQ",titulo_o_nombre:"¿El precio puede cambiar una vez iniciada la obra?",subtitulo_o_zona:"Precio cerrado",texto_o_respuesta:"No. Los montos se fijan de antemano antes de comenzar y no sufren modificaciones sorpresa, salvo que vos nos pidas sumar tareas adicionales.",calificacion:"",activo:"SI"},
+  {tipo:"FAQ",titulo_o_nombre:"¿Cómo garantizan la seguridad de las personas que trabajan en mi casa?",subtitulo_o_zona:"Seguridad",texto_o_respuesta:"En RH+ Servicios contamos con todos los datos personales registrados de cada especialista de nuestro staff, para que abras la puerta de tu casa con total tranquilidad.",calificacion:"",activo:"SI"},
+  {tipo:"FAQ",titulo_o_nombre:"¿Cuánto tardan en comenzar el trabajo?",subtitulo_o_zona:"Plazos",texto_o_respuesta:"Una vez que aprobás el presupuesto, en 48 horas un especialista de nuestro equipo inicia la obra o servicio, cumpliendo los plazos previstos.",calificacion:"",activo:"SI"},
+  {tipo:"FAQ",titulo_o_nombre:"¿Qué zonas cubren y los trabajos tienen garantía?",subtitulo_o_zona:"Cobertura",texto_o_respuesta:"Trabajamos en toda la ciudad de Bahía Blanca y localidades de alrededores. Todos los trabajos cuentan con respaldo y garantía de RH+ Servicios.",calificacion:"",activo:"SI"}
+];
+
+/* ============================================================
+   UTILIDADES
+   ============================================================ */
+const $ = (s, r=document) => r.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const yes = v => ["si","sí","true","1","x","yes"].includes(String(v ?? "").trim().toLowerCase());
+
+function cleanWhatsApp(v){
+  let d = String(v ?? "").replace(/\D/g,"");
+  if(!d) return "";
+  if(d.length === 10) d = "549" + d;
+  else if(d.length === 11 && d.startsWith("0")) d = "549" + d.slice(1);
+  return d;
+}
+function cleanTelHref(v){
+  const raw = String(v ?? "").trim();
+  if(!raw) return "";
+  const d = raw.replace(/\D/g,"");
+  if(!d) return "";
+  if(raw.startsWith("+")) return "tel:+" + d;
+  if(d.length === 10) return "tel:+549" + d;
+  if(d.length === 11 && d.startsWith("0")) return "tel:+549" + d.slice(1);
+  if(d.startsWith("54") && d.length >= 12) return "tel:+" + d;
+  return "tel:" + d;
+}
+function cleanUrl(v){
+  const s = String(v ?? "").trim();
+  if(!s) return "";
+  return /^https?:\/\//i.test(s) ? s : "https://" + s;
+}
+function cleanInstagram(v){
+  const s = String(v ?? "").trim();
+  if(!s) return {url:"", label:""};
+  if(/^https?:\/\//i.test(s)){
+    const m = s.replace(/\/+$/,"").split("/").pop();
+    return {url: s, label: m ? "@" + m.replace(/^@/,"") : "Instagram"};
+  }
+  const handle = s.replace(/^@/,"");
+  return {url: "https://instagram.com/" + encodeURIComponent(handle), label: "@" + handle};
+}
+const waLink = txt => "https://wa.me/" + cleanWhatsApp(LIVE_CFG.whatsapp || CONFIG.whatsapp) + "?text=" + encodeURIComponent(txt);
+
+function parseDeadline(fechaStr, horaStr){
+  const f = String(fechaStr ?? "").trim();
+  const h = String(horaStr ?? "").trim();
+  if(!f) return null;
+  if(/^\d{4}-\d{2}-\d{2}T/.test(f)){
+    const d = new Date(f);
+    return isNaN(d) ? null : d;
+  }
+  let y, mo, da, inlineTime = "";
+  const isoM = f.match(/^(\d{4})-(\d{1,2})-(\d{1,2})(?:[\sT]+(\d{1,2}:\d{2}(?::\d{2})?))?/);
+  const argM = f.match(/^(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{4})(?:[\sT]+(\d{1,2}:\d{2}(?::\d{2})?))?/);
+  if(isoM) [, y, mo, da, inlineTime] = isoM;
+  else if(argM) [, da, mo, y, inlineTime] = argM;
+  else {
+    const fb = new Date(f);
+    return isNaN(fb) ? null : fb;
+  }
+  const timeRaw = h || inlineTime || "23:59:59";
+  const tm = timeRaw.match(/^(\d{1,2}):(\d{2})(?::(\d{2}))?/);
+  const hh = tm ? tm[1].padStart(2,"0") : "23";
+  const mm = tm ? tm[2].padStart(2,"0") : "59";
+  const ss = tm && tm[3] ? tm[3].padStart(2,"0") : "59";
+  const d = new Date(`${y}-${String(mo).padStart(2,"0")}-${String(da).padStart(2,"0")}T${hh}:${mm}:${ss}-03:00`);
+  return isNaN(d) ? null : d;
+}
+
+function parseCSV(text){
+  const rows=[]; let row=[], cur="", q=false;
+  for(let i=0;i<text.length;i++){
+    const c=text[i];
+    if(q){ if(c==='"'){ if(text[i+1]==='"'){cur+='"';i++;} else q=false; } else cur+=c; }
+    else if(c==='"') q=true;
+    else if(c===","){ row.push(cur); cur=""; }
+    else if(c==="\n"){ row.push(cur); rows.push(row); row=[]; cur=""; }
+    else if(c!=="\r") cur+=c;
+  }
+  if(cur.length||row.length){ row.push(cur); rows.push(row); }
+  const head = (rows.shift()||[]).map(h=>h.replace(/^\uFEFF/,"").trim().toLowerCase());
+  return rows.filter(r=>r.some(x=>x.trim())).map(r=>Object.fromEntries(head.map((h,i)=>[h,(r[i]||"").trim()])));
+}
+
+async function fetchCsv(url, fallback){
+  if(!url) return fallback;
+  try{
+    const res = await fetch(url, {cache:"no-store"});
+    if(!res.ok) throw new Error(res.status);
+    const parsed = parseCSV(await res.text());
+    return parsed.length ? parsed : fallback;
+  }catch(e){
+    console.warn("Uso respaldo local para", url, e);
+    return fallback;
+  }
+}
+
+function toast(msg){
+  const t = $("#toast");
+  t.textContent = msg;
+  t.classList.add("on");
+  clearTimeout(toast.t);
+  toast.t = setTimeout(()=>t.classList.remove("on"), 2200);
+}
+
+/* ============================================================
+   ESTADO GLOBAL
+   ============================================================ */
+let services = [], works = [], reviews = [], faqs = [];
+let activeRubro = "Todos", searchQ = "";
+let selectedServices = new Set(["Electricidad"]);
+let selectedUrg = "Esta semana";
+let promoDeadline = null;
+
+/* ============================================================
+   CONFIGURACIÓN DINÁMICA (PESTAÑA Config)
+   ============================================================ */
+function applyConfig(){
+  const brand = (LIVE_CFG.nombre_tienda || "RH+ SERVICIOS").trim();
+  const sub = (LIVE_CFG.subtitulo_marca || "SERVICIOS GENERALES · CONFIANZA · CALIDAD").trim();
+  const zone = (LIVE_CFG.zona_cobertura || "Bahía Blanca y alrededores").trim();
+  const plazo = (LIVE_CFG.plazo_inicio || "48 HS.").trim();
+
+  document.title = `${brand} · ${zone}`;
+  $("#topbar").textContent = LIVE_CFG.topbar_texto || `Presupuestos sin cargo · Atención profesional · Trabajos con garantía · ${zone}`;
+  $("#hdName").textContent = brand;
+  $("#hdSub").textContent = sub;
+  $("#heroZone").textContent = zone;
+  $("#heroTitle").textContent = LIVE_CFG.hero_titulo || CONFIG.hero_titulo;
+  $("#heroSub").textContent = LIVE_CFG.hero_subtitulo || CONFIG.hero_subtitulo;
+  $("#heroCta").textContent = "📋 " + (LIVE_CFG.hero_cta || "Pedí tu presupuesto sin cargo");
+  $("#metricStart").textContent = plazo;
+  $("#trustStart").textContent = plazo;
+  $("#stepStart").textContent = plazo;
+  $("#sideStart").textContent = plazo;
+  $("#workZoneTxt").textContent = zone;
+
+  // Foto de portada opcional desde Config (si el cliente pega URL de imgBB)
+  if(LIVE_CFG.hero_imagen){
+    $("#heroPhotoBox").innerHTML = `<img src="${esc(LIVE_CFG.hero_imagen)}" alt="${esc(brand)}" onerror="this.remove()">`;
+  }
+
+  // Enlaces directos de WhatsApp y teléfono
+  const hello = waLink(`Hola ${brand}! 👋 Quiero pedir un presupuesto sin cargo.`);
+  const waNum = cleanWhatsApp(LIVE_CFG.whatsapp);
+  ["#heroWa","#fabWa","#mobWa"].forEach(sel=>{
+    const el = $(sel);
+    if(!el) return;
+    if(waNum){ el.href = hello; el.style.display = ""; }
+    else { el.style.display = "none"; }
+  });
+
+  if(LIVE_CFG.telefono){
+    $("#heroTel").href = cleanTelHref(LIVE_CFG.telefono);
+    $("#heroTelTxt").textContent = LIVE_CFG.telefono;
+    $("#heroTel").style.display = "inline-flex";
+  } else {
+    $("#heroTel").style.display = "none";
+  }
+
+  // Footer
+  $("#ftName").textContent = brand;
+  $("#ftSub").textContent = sub;
+  $("#ftCopy").textContent = `© ${brand} · Todos los derechos reservados.`;
+  $("#ftZone").textContent = zone;
+
+  const meta = [];
+  if(zone) meta.push("📍 " + esc(zone));
+  if(LIVE_CFG.horarios) meta.push("🕒 " + esc(LIVE_CFG.horarios));
+  $("#ftMeta").innerHTML = meta.join("<br>");
+
+  const contacts = [];
+  if(waNum){
+    contacts.push(`<a href="${hello}" target="_blank" rel="noopener">💬 WhatsApp: ${esc(LIVE_CFG.telefono || LIVE_CFG.whatsapp)}</a>`);
+  }
+  if(LIVE_CFG.telefono){
+    contacts.push(`<a href="${esc(cleanTelHref(LIVE_CFG.telefono))}">📞 Llamar: ${esc(LIVE_CFG.telefono)}</a>`);
+  }
+  if(LIVE_CFG.email){
+    contacts.push(`<a href="mailto:${esc(LIVE_CFG.email)}">✉️ ${esc(LIVE_CFG.email)}</a>`);
+  }
+  if(LIVE_CFG.facebook){
+    contacts.push(`<a href="${esc(cleanUrl(LIVE_CFG.facebook))}" target="_blank" rel="noopener">📘 Facebook</a>`);
+  }
+  if(LIVE_CFG.instagram){
+    const ig = cleanInstagram(LIVE_CFG.instagram);
+    if(ig.url) contacts.push(`<a href="${esc(ig.url)}" target="_blank" rel="noopener">📸 Instagram (${esc(ig.label)})</a>`);
+  }
+  $("#ftContact").innerHTML = contacts.join("");
+
+  // Promo con contador
+  $("#promoTitle").textContent = LIVE_CFG.promo_titulo || "Promoción de Temporada";
+  $("#promoSub").textContent = LIVE_CFG.promo_subtitulo || "";
+  promoDeadline = parseDeadline(LIVE_CFG.promo_fecha_limite, LIVE_CFG.promo_hora_limite);
+  tickPromo();
+  updateQuotePreview();
+}
+
+function tickPromo(){
+  const promoEl = $("#promo");
+  const countEl = $("#count");
+  if(!yes(LIVE_CFG.promo_activa)){
+    promoEl.style.display = "none";
+    return;
+  }
+  const showCounter = yes(LIVE_CFG.promo_mostrar_contador);
+  if(promoDeadline){
+    const left = promoDeadline - new Date();
+    if(!(left > 0)){
+      promoEl.style.display = "none";
+      return;
+    }
+    promoEl.style.display = "";
+    if(showCounter){
+      countEl.style.display = "";
+      const s = Math.floor(left / 1000);
+      $("#cd").textContent = Math.floor(s / 86400);
+      $("#ch").textContent = String(Math.floor(s % 86400 / 3600)).padStart(2,"0");
+      $("#cm").textContent = String(Math.floor(s % 3600 / 60)).padStart(2,"0");
+      $("#cs").textContent = String(s % 60).padStart(2,"0");
+    } else {
+      countEl.style.display = "none";
+    }
+  } else {
+    promoEl.style.display = "";
+    countEl.style.display = "none";
+  }
+}
+
+/* ============================================================
+   SERVICIOS (PESTAÑA Servicios)
+   ============================================================ */
+function renderRubroChips(){
+  const rubros = ["Todos", ...new Set(services.map(s=>s.rubro).filter(Boolean))];
+  $("#rubroChips").innerHTML = rubros.map(r=>
+    `<button type="button" class="chip${r===activeRubro?" on":""}" data-rubro="${esc(r)}" role="tab">${esc(r)}</button>`
+  ).join("");
+}
+
+function renderServices(){
+  const q = searchQ.toLowerCase();
+  const list = services
+    .filter(s => (activeRubro==="Todos" || s.rubro===activeRubro) && (!q || (s.nombre+" "+s.rubro+" "+s.desc+" "+s.detail).toLowerCase().includes(q)))
+    .sort((a,b) => Number(b.dest) - Number(a.dest));
+
+  $("#srvCount").textContent = `${list.length} ${list.length===1?"servicio disponible":"servicios disponibles"}`;
+  if(!list.length){
+    $("#srvGrid").innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:38px 10px;color:var(--text-muted)">No encontramos ese rubro en el listado. <strong>¡Consultanos igual!</strong> Cubrimos muchos servicios más.</div>`;
+    return;
+  }
+
+  $("#srvGrid").innerHTML = list.map(s=>`
+    <article class="srv-card reveal" data-id="${esc(s.id)}">
+      ${s.img ? `<div class="srv-thumb" data-act="detail"><img src="${esc(s.img)}" alt="${esc(s.nombre)}" loading="lazy" onerror="this.parentElement.remove()"></div>` : ""}
+      <div class="srv-top">
+        <span class="srv-ic" aria-hidden="true">${esc(s.icono)}</span>
+        ${s.etiqueta ? `<span class="srv-badge${s.dest?" hot":""}">${esc(s.etiqueta)}</span>` : ""}
+      </div>
+      <div class="srv-body">
+        <span class="srv-rubro">${esc(s.rubro)}</span>
+        <h3>${esc(s.nombre)}</h3>
+        <p>${esc(s.desc)}</p>
+        <div class="srv-actions">
+          <button type="button" class="btn ghost" data-act="detail">Ver detalle</button>
+          <button type="button" class="btn cta" data-act="quote">Presupuestar</button>
+        </div>
+      </div>
+    </article>
+  `).join("");
+  observe();
+}
+
+function renderServicePicker(){
+  $("#srvPicker").innerHTML = services.map(s=>`
+    <button type="button" class="pick-pill${selectedServices.has(s.nombre)?" on":""}" data-pick="${esc(s.nombre)}">
+      ${esc(s.icono)} ${esc(s.nombre)}
+    </button>
+  `).join("");
+}
+
+/* ============================================================
+   COTIZADOR WHATSAPP
+   ============================================================ */
+function buildQuoteText(){
+  const brand = (LIVE_CFG.nombre_tienda || "RH+ SERVICIOS").trim();
+  const chosen = [...selectedServices];
+  const prop = $("#qProp").value;
+  const zone = $("#qZone").value.trim() || (LIVE_CFG.zona_cobertura || "Bahía Blanca");
+  const name = $("#qName").value.trim();
+  const time = $("#qTime").value;
+  const desc = $("#qDesc").value.trim();
+
+  const lines = [
+    `Hola ${brand}! 👋 Quiero pedir un presupuesto sin cargo:`,
+    "",
+    `• Servicio(s): ${chosen.length ? chosen.join(", ") : "A consultar"}`,
+    `• Lugar: ${prop}`,
+    `• Zona / Barrio: ${zone}`,
+    `• Urgencia: ${selectedUrg}`,
+    `• Horario para visita: ${time}`
+  ];
+  if(name) lines.push(`• Nombre: ${name}`);
+  if(desc) lines.push(`• Detalle del trabajo: ${desc}`);
+  lines.push("", "¿Cuándo podríamos coordinar la visita del profesional?");
+  return lines.join("\n");
+}
+
+function updateQuotePreview(){
+  const txt = buildQuoteText();
+  $("#waPreview").textContent = txt;
+  $("#directWaBtn").href = waLink(txt);
+}
+
+/* ============================================================
+   TRABAJOS, RESEÑAS Y FAQ
+   ============================================================ */
+function renderWorks(){
+  const sec = $("#trabajos");
+  if(!works.length){ sec.style.display = "none"; return; }
+  sec.style.display = "";
+  $("#workGrid").innerHTML = works.map((w,i)=>`
+    <article class="work-card reveal" data-work="${i}">
+      <div class="work-img">
+        <span class="work-tag">${esc(w.rubro)}</span>
+        ${w.img ? `<img src="${esc(w.img)}" alt="${esc(w.titulo)}" loading="lazy" onerror="this.remove()">` : `<div class="work-placeholder"><span>📸</span>Obra terminada · RH+</div>`}
+      </div>
+      <div class="work-body">
+        <span class="work-zone">📍 ${esc(w.zona)}</span>
+        <h3>${esc(w.titulo)}</h3>
+        <p>${esc(w.desc)}</p>
+      </div>
+    </article>
+  `).join("");
+  observe();
+}
+
+function renderReviews(){
+  const sec = $("#resenas");
+  if(!reviews.length){ sec.style.display = "none"; return; }
+  sec.style.display = "";
+  $("#revGrid").innerHTML = reviews.map(r=>{
+    const st = Math.max(1, Math.min(5, parseInt(r.calificacion,10) || 5));
+    return `<article class="rev-card reveal">
+      <div class="stars" aria-label="${st} de 5 estrellas">${"★".repeat(st)}${"☆".repeat(5-st)}</div>
+      <p>“${esc(r.texto)}”</p>
+      <div class="rev-author"><b>${esc(r.nombre)}</b><small>${esc(r.zona)}</small></div>
+    </article>`;
+  }).join("");
+  observe();
+}
+
+function renderFaqs(){
+  const sec = $("#preguntas");
+  if(!faqs.length){ sec.style.display = "none"; return; }
+  sec.style.display = "";
+  $("#faqList").innerHTML = faqs.map((f,i)=>`
+    <div class="faq-item${i===0?" open":""}">
+      <button type="button" class="faq-q" aria-expanded="${i===0?"true":"false"}">
+        <span>${esc(f.pregunta)}</span><i>+</i>
+      </button>
+      <div class="faq-a">${esc(f.respuesta)}</div>
+    </div>
+  `).join("");
+}
+
+/* ============================================================
+   MODAL
+   ============================================================ */
+function openModal(html){
+  $("#mContent").innerHTML = html;
+  $("#ovModal").classList.add("open");
+  $("#ovModal").setAttribute("aria-hidden","false");
+  document.body.style.overflow = "hidden";
+}
+function closeModal(){
+  $("#ovModal").classList.remove("open");
+  $("#ovModal").setAttribute("aria-hidden","true");
+  document.body.style.overflow = "";
+}
+
+function openServiceModal(s){
+  const plazo = (LIVE_CFG.plazo_inicio || "48 HS.").trim();
+  const msg = waLink(`Hola ${LIVE_CFG.nombre_tienda || "RH+ SERVICIOS"}! 👋 Quiero pedir presupuesto sin cargo para el servicio de ${s.nombre}.`);
+  openModal(`
+    <div class="m-hero">
+      <span aria-hidden="true">${esc(s.icono)}</span>
+      ${s.img ? `<img src="${esc(s.img)}" alt="${esc(s.nombre)}" onerror="this.remove()">` : ""}
+    </div>
+    <div class="m-body">
+      <span class="srv-rubro">${esc(s.rubro)}</span>
+      <h3>${esc(s.nombre)}</h3>
+      <p>${esc(s.detail || s.desc)}</p>
+      <div class="m-guar">🛡️ Presupuesto sin cargo · Precio cerrado sin modificaciones · Inicio en ${esc(plazo)} con personal verificado y garantía.</div>
+      <div class="m-acts">
+        <button type="button" class="btn cta" id="mGoQuote">📋 Cotizar este servicio</button>
+        <a class="btn wa" href="${msg}" target="_blank" rel="noopener">💬 Consultar ahora</a>
+      </div>
+    </div>
+  `);
+  $("#mGoQuote").onclick = () => {
+    selectAndScrollToQuote(s.nombre);
+    closeModal();
+  };
+}
+
+function openWorkModal(w){
+  const msg = waLink(`Hola ${LIVE_CFG.nombre_tienda || "RH+ SERVICIOS"}! 👋 Vi el trabajo "${w.titulo}" en su web y quiero pedir un presupuesto similar.`);
+  openModal(`
+    <div class="m-hero">
+      <span aria-hidden="true">🛠️</span>
+      ${w.img ? `<img src="${esc(w.img)}" alt="${esc(w.titulo)}" onerror="this.remove()">` : ""}
+    </div>
+    <div class="m-body">
+      <span class="srv-rubro">${esc(w.rubro)} · 📍 ${esc(w.zona)}</span>
+      <h3>${esc(w.titulo)}</h3>
+      <p>${esc(w.desc)}</p>
+      <div class="m-acts">
+        <a class="btn cta" href="${msg}" target="_blank" rel="noopener">💬 Pedir presupuesto similar</a>
+      </div>
+    </div>
+  `);
+}
+
+function selectAndScrollToQuote(serviceName){
+  selectedServices.add(serviceName);
+  renderServicePicker();
+  updateQuotePreview();
+  toast(`✅ ${serviceName} agregado a tu solicitud`);
+  $("#presupuesto").scrollIntoView({behavior:"smooth"});
+}
+
+/* ============================================================
+   ANIMACIÓN SCROLL REVEAL
+   ============================================================ */
+let io;
+function observe(){
+  if(!("IntersectionObserver" in window)){
+    document.querySelectorAll(".reveal").forEach(e=>e.classList.add("in"));
+    return;
+  }
+  io = io || new IntersectionObserver(es=>{
+    es.forEach(e=>{
+      if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }
+    });
+  }, {threshold:.10});
+  document.querySelectorAll(".reveal:not(.in)").forEach((el,i)=>{
+    el.style.transitionDelay = Math.min(i % 3, 2) * 60 + "ms";
+    io.observe(el);
+  });
+}
+
+/* ============================================================
+   EVENTOS
+   ============================================================ */
+$("#rubroChips").addEventListener("click", e=>{
+  const b = e.target.closest("[data-rubro]");
+  if(!b) return;
+  activeRubro = b.dataset.rubro;
+  renderRubroChips();
+  renderServices();
+});
+
+$("#srvSearch").addEventListener("input", e=>{
+  searchQ = e.target.value.trim();
+  renderServices();
+});
+
+$("#srvGrid").addEventListener("click", e=>{
+  const card = e.target.closest(".srv-card");
+  if(!card) return;
+  const s = services.find(x=>x.id === card.dataset.id);
+  if(!s) return;
+  const act = e.target.closest("[data-act]")?.dataset.act;
+  if(act === "quote") selectAndScrollToQuote(s.nombre);
+  else if(act === "detail") openServiceModal(s);
+});
+
+$("#srvPicker").addEventListener("click", e=>{
+  const b = e.target.closest("[data-pick]");
+  if(!b) return;
+  const name = b.dataset.pick;
+  if(selectedServices.has(name)) selectedServices.delete(name);
+  else selectedServices.add(name);
+  renderServicePicker();
+  updateQuotePreview();
+});
+
+$("#urgGroup").addEventListener("click", e=>{
+  const b = e.target.closest("[data-urg]");
+  if(!b) return;
+  selectedUrg = b.dataset.urg;
+  document.querySelectorAll("#urgGroup .urg-btn").forEach(x=>x.classList.toggle("on", x === b));
+  updateQuotePreview();
+});
+
+["#qProp","#qZone","#qName","#qTime","#qDesc"].forEach(sel=>{
+  $(sel).addEventListener("input", updateQuotePreview);
+  $(sel).addEventListener("change", updateQuotePreview);
+});
+
+$("#quoteForm").addEventListener("submit", e=>{
+  e.preventDefault();
+  window.open(waLink(buildQuoteText()), "_blank", "noopener");
+});
+
+$("#workGrid").addEventListener("click", e=>{
+  const c = e.target.closest("[data-work]");
+  if(!c) return;
+  const w = works[+c.dataset.work];
+  if(w) openWorkModal(w);
+});
+
+$("#faqList").addEventListener("click", e=>{
+  const btn = e.target.closest(".faq-q");
+  if(!btn) return;
+  const item = btn.parentElement;
+  const open = item.classList.toggle("open");
+  btn.setAttribute("aria-expanded", String(open));
+});
+
+$("#mClose").addEventListener("click", closeModal);
+$("#ovModal").addEventListener("click", e=>{ if(e.target === $("#ovModal")) closeModal(); });
+document.addEventListener("keydown", e=>{ if(e.key === "Escape") closeModal(); });
+
+/* ============================================================
+   CARGA INICIAL EN PARALELO DESDE GOOGLE SHEETS
+   ============================================================ */
+async function init(){
+  applyConfig();
+  setInterval(tickPromo, 1000);
+
+  const [cfgRows, srvRows, workRows, rfRows] = await Promise.all([
+    fetchCsv(CONFIG.configCsvUrl, []),
+    fetchCsv(CONFIG.serviciosCsvUrl, DEMO_SERVICIOS),
+    fetchCsv(CONFIG.trabajosCsvUrl, DEMO_TRABAJOS),
+    fetchCsv(CONFIG.resenasFaqCsvUrl, DEMO_RESENAS_FAQ)
+  ]);
+
+  for(const r of cfgRows){
+    const key = String(r.clave ?? r.key ?? "").trim().toLowerCase();
+    if(!key) continue;
+    const val = r.valor !== undefined ? r.valor : "";
+    LIVE_CFG[key] = String(val).trim();
+  }
+
+  services = srvRows.map((r,i)=>({
+    id: String(r.id || i+1),
+    nombre: r.nombre || "Servicio",
+    rubro: r.rubro || "Servicios Generales",
+    desc: r.descripcion_corta || r.descripcion || "",
+    detail: r.detalle_completo || r.descripcion_corta || "",
+    icono: r.icono || "🛠️",
+    etiqueta: r.etiqueta || "",
+    img: r.imagen || "",
+    dest: yes(r.destacado),
+    activo: r.activo === undefined || r.activo === "" ? true : yes(r.activo)
+  })).filter(s=>s.activo);
+
+  works = workRows.map((r,i)=>({
+    id: String(r.id || i+1),
+    titulo: r.titulo || "Trabajo realizado",
+    rubro: r.rubro || "Servicios",
+    zona: r.zona || LIVE_CFG.zona_cobertura || "Bahía Blanca",
+    desc: r.descripcion || "",
+    img: r.imagen || "",
+    activo: r.activo === undefined || r.activo === "" ? true : yes(r.activo)
+  })).filter(w=>w.activo);
+
+  const activeRf = rfRows.filter(r => r.activo === undefined || r.activo === "" ? true : yes(r.activo));
+  reviews = activeRf.filter(r => String(r.tipo || "").trim().toUpperCase().startsWith("RES")).map(r=>({
+    nombre: r.titulo_o_nombre || "Cliente",
+    zona: r.subtitulo_o_zona || "Bahía Blanca",
+    texto: r.texto_o_respuesta || "",
+    calificacion: r.calificacion || "5"
+  }));
+  faqs = activeRf.filter(r => String(r.tipo || "").trim().toUpperCase() === "FAQ").map(r=>({
+    pregunta: r.titulo_o_nombre || "",
+    respuesta: r.texto_o_respuesta || ""
+  }));
+
+  if(services.length && !selectedServices.size) selectedServices.add(services[0].nombre);
+
+  applyConfig();
+  renderRubroChips();
+  renderServices();
+  renderServicePicker();
+  renderWorks();
+  renderReviews();
+  renderFaqs();
+  updateQuotePreview();
+  observe();
+}
+
+init();
+</script>
+</body>
+</html>
