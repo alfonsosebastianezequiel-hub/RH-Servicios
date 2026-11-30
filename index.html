@@ -780,7 +780,7 @@ body.rh-intro-done .brand-mark{opacity:1}
           <p class="lead" id="heroSub">Te enviamos un profesional sin cargo para cotizar. Si aceptás, en 48 hs. comienza un especialista verificado de nuestro staff con precio cerrado y garantía.</p>
           <div class="hero-ctas">
             <a class="btn cta" id="heroCta" href="#presupuesto">📋 Pedí tu presupuesto sin cargo</a>
-            <a class="btn wa" id="heroWa" href="#" target="_blank" rel="noopener">💬 Consultar por WhatsApp</a>
+            <a class="btn wa" id="heroWa" href="#" target="_blank" rel="noopener noreferrer">💬 Consultar por WhatsApp</a>
           </div>
           <a class="hero-phone" id="heroTel" href="tel:+5492914403367">📞 Atención directa: <strong id="heroTelTxt">291 440-3367</strong></a>
         </div>
@@ -965,7 +965,7 @@ body.rh-intro-done .brand-mark{opacity:1}
             <li>✅ Inicio en <span id="sideStart">48 HS.</span> una vez aprobado</li>
             <li>✅ Especialistas verificados y con garantía</li>
           </ul>
-          <a class="btn wa" id="directWaBtn" href="#" target="_blank" rel="noopener" style="width:100%">💬 Abrir WhatsApp ahora</a>
+          <a class="btn wa" id="directWaBtn" href="#" target="_blank" rel="noopener noreferrer" style="width:100%">💬 Abrir WhatsApp ahora</a>
         </aside>
       </div>
     </div>
@@ -1031,20 +1031,20 @@ body.rh-intro-done .brand-mark{opacity:1}
     </div>
     <div class="ft-copy">
       <span id="ftCopy">© RH+ SERVICIOS · Todos los derechos reservados.</span>
-      <a id="ftZone" href="https://www.google.com/maps/search/?api=1&query=Bah%C3%ADa%20Blanca" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">📍 Bahía Blanca y alrededores</a>
+      <a id="ftZone" href="https://www.google.com/maps/search/?api=1&query=Bah%C3%ADa%20Blanca" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline">📍 Bahía Blanca y alrededores</a>
     </div>
   </div>
 </footer>
 
 <!-- Botón flotante WhatsApp -->
-<a class="wafab" id="fabWa" href="#" target="_blank" rel="noopener" aria-label="Consultar por WhatsApp">
+<a class="wafab" id="fabWa" href="#" target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp">
   <span style="font-size:28px;line-height:1" aria-hidden="true">💬</span>
 </a>
 
 <!-- Barra fija móvil -->
 <div class="mob-bar">
   <a class="btn cta" href="#presupuesto">📋 Presupuesto</a>
-  <a class="btn wa" id="mobWa" href="#" target="_blank" rel="noopener">💬 WhatsApp</a>
+  <a class="btn wa" id="mobWa" href="#" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a>
 </div>
 
 <!-- Modal genérico (Detalle de servicio / Foto de trabajo) -->
@@ -1313,13 +1313,13 @@ function applyConfig(){
   }
 
   const meta = [];
-  if(zone) meta.push(`<a href="${esc(zoneHref)}" target="_blank" rel="noopener" style="color:#fff;font-weight:700;text-decoration:none">📍 ${esc(zone)}</a>`);
+  if(zone) meta.push(`<a href="${esc(zoneHref)}" target="_blank" rel="noopener noreferrer" style="color:#fff;font-weight:700;text-decoration:none">📍 ${esc(zone)}</a>`);
   if(LIVE_CFG.horarios) meta.push("🕒 " + esc(LIVE_CFG.horarios));
   $("#ftMeta").innerHTML = meta.join("<br>");
 
   const contacts = [];
   if(waNum){
-    contacts.push(`<a href="${hello}" target="_blank" rel="noopener">💬 WhatsApp: ${esc(LIVE_CFG.telefono || LIVE_CFG.whatsapp)}</a>`);
+    contacts.push(`<a href="${hello}" target="_blank" rel="noopener noreferrer">💬 WhatsApp: ${esc(LIVE_CFG.telefono || LIVE_CFG.whatsapp)}</a>`);
   }
   if(LIVE_CFG.telefono){
     contacts.push(`<a href="${esc(cleanTelHref(LIVE_CFG.telefono))}">📞 Llamar: ${esc(LIVE_CFG.telefono)}</a>`);
@@ -1328,11 +1328,11 @@ function applyConfig(){
     contacts.push(`<a href="mailto:${esc(LIVE_CFG.email)}">✉️ ${esc(LIVE_CFG.email)}</a>`);
   }
   if(LIVE_CFG.facebook){
-    contacts.push(`<a href="${esc(cleanUrl(LIVE_CFG.facebook))}" target="_blank" rel="noopener">📘 Facebook</a>`);
+    contacts.push(`<a href="${esc(cleanUrl(LIVE_CFG.facebook))}" target="_blank" rel="noopener noreferrer">📘 Facebook</a>`);
   }
   if(LIVE_CFG.instagram){
     const ig = cleanInstagram(LIVE_CFG.instagram);
-    if(ig.url) contacts.push(`<a href="${esc(ig.url)}" target="_blank" rel="noopener">📸 Instagram (${esc(ig.label)})</a>`);
+    if(ig.url) contacts.push(`<a href="${esc(ig.url)}" target="_blank" rel="noopener noreferrer">📸 Instagram (${esc(ig.label)})</a>`);
   }
   $("#ftContact").innerHTML = contacts.join("");
 
@@ -1541,7 +1541,7 @@ function openServiceModal(s){
       <div class="m-guar">🛡️ Presupuesto sin cargo · Precio cerrado sin modificaciones · Inicio en ${esc(plazo)} con personal verificado y garantía.</div>
       <div class="m-acts">
         <button type="button" class="btn cta" id="mGoQuote">📋 Cotizar este servicio</button>
-        <a class="btn wa" href="${msg}" target="_blank" rel="noopener">💬 Consultar ahora</a>
+        <a class="btn wa" href="${msg}" target="_blank" rel="noopener noreferrer">💬 Consultar ahora</a>
       </div>
     </div>
   `);
@@ -1563,7 +1563,7 @@ function openWorkModal(w){
       <h3>${esc(w.titulo)}</h3>
       <p>${esc(w.desc)}</p>
       <div class="m-acts">
-        <a class="btn cta" href="${msg}" target="_blank" rel="noopener">💬 Pedir presupuesto similar</a>
+        <a class="btn cta" href="${msg}" target="_blank" rel="noopener noreferrer">💬 Pedir presupuesto similar</a>
       </div>
     </div>
   `);
@@ -1739,6 +1739,7 @@ async function init(){
   renderFaqs();
   updateQuotePreview();
   observe();
+  window.__rhIntroControl?.notifyDataReady();
 }
 
 init();
@@ -1746,7 +1747,7 @@ init();
 /* ============================================================
    CONTROL DE INTRO ANIMADA RH+ (R barrido -> H barrido -> + salto -> minimiza al logo)
    ============================================================ */
-(function(){
+window.__rhIntroControl = (function(){
   const splash = document.getElementById("rhSplash");
   const badge = document.getElementById("rhSplashBadge");
   const wordmark = document.getElementById("rhWordmark");
@@ -1756,11 +1757,17 @@ init();
 
   if(!splash || !badge || !targetMark){
     document.body.classList.add("rh-intro-done");
-    return;
+    return { notifyDataReady(){}, finishNow(){} };
   }
 
   const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const MIN_DWELL_MS = 2250;
+  const MAX_WAIT_MS = 3100;
+  const startedAt = performance.now();
+
   let finished = false;
+  let minimizingStarted = false;
+  let dataReady = false;
   let minimizeTimer = null;
   let cleanupTimer = null;
 
@@ -1775,7 +1782,8 @@ init();
   }
 
   function minimizeToHeaderLogo(){
-    if(finished) return;
+    if(finished || minimizingStarted) return;
+    minimizingStarted = true;
     clearTimeout(minimizeTimer);
     splash.classList.add("minimizing");
 
@@ -1812,9 +1820,17 @@ init();
     cleanupTimer = setTimeout(completeIntro, 950);
   }
 
+  function scheduleMinimize(){
+    if(finished || minimizingStarted) return;
+    const elapsed = performance.now() - startedAt;
+    const wait = Math.max(0, MIN_DWELL_MS - elapsed);
+    clearTimeout(minimizeTimer);
+    minimizeTimer = setTimeout(minimizeToHeaderLogo, wait);
+  }
+
   if(reduced){
     completeIntro();
-    return;
+    return { notifyDataReady(){}, finishNow: completeIntro };
   }
 
   skipBtn?.addEventListener("click", completeIntro);
@@ -1822,10 +1838,17 @@ init();
   requestAnimationFrame(() => {
     requestAnimationFrame(() => {
       splash.classList.add("play");
-      // R (~0.15s-0.97s) -> H (~0.62s-1.44s) -> + salto (~1.12s-2.02s) -> minimiza a las 2.45s
-      minimizeTimer = setTimeout(minimizeToHeaderLogo, 2450);
+      minimizeTimer = setTimeout(minimizeToHeaderLogo, MAX_WAIT_MS);
     });
   });
+
+  return {
+    notifyDataReady(){
+      dataReady = true;
+      scheduleMinimize();
+    },
+    finishNow: completeIntro
+  };
 })();
 
 </script>
