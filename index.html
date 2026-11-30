@@ -911,7 +911,7 @@ footer p{font-size:14px;line-height:1.6}
     </div>
     <div class="ft-copy">
       <span id="ftCopy">© RH+ SERVICIOS · Todos los derechos reservados.</span>
-      <span id="ftZone">Bahía Blanca y alrededores</span>
+      <a id="ftZone" href="https://www.google.com/maps/search/?api=1&query=Bah%C3%ADa%20Blanca" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">📍 Bahía Blanca y alrededores</a>
     </div>
   </div>
 </footer>
@@ -957,6 +957,7 @@ const CONFIG = {
   facebook: "",
   instagram: "",
   zona_cobertura: "Bahía Blanca y alrededores",
+  zona_cobertura_url: "",
   horarios: "Lunes a Sábado de 8 a 20 hs",
   topbar_texto: "Presupuestos sin cargo · Atención profesional · Trabajos con garantía · Bahía Blanca y alrededores",
   hero_titulo: "No esperes más, pedí presupuesto para tu obra o servicio.",
@@ -1040,6 +1041,12 @@ function cleanUrl(v){
   const s = String(v ?? "").trim();
   if(!s) return "";
   return /^https?:\/\//i.test(s) ? s : "https://" + s;
+}
+function mapsLink(urlVal, labelVal){
+  const u = cleanUrl(urlVal);
+  if(u) return u;
+  const q = String(labelVal ?? "").trim();
+  return q ? "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q) : "";
 }
 function cleanInstagram(v){
   const s = String(v ?? "").trim();
@@ -1178,10 +1185,15 @@ function applyConfig(){
   $("#ftName").textContent = brand;
   $("#ftSub").textContent = sub;
   $("#ftCopy").textContent = `© ${brand} · Todos los derechos reservados.`;
-  $("#ftZone").textContent = zone;
+  const zoneHref = mapsLink(LIVE_CFG.zona_cobertura_url, zone);
+  const ftZoneEl = $("#ftZone");
+  if(ftZoneEl){
+    ftZoneEl.textContent = "📍 " + zone;
+    if(zoneHref) ftZoneEl.href = zoneHref;
+  }
 
   const meta = [];
-  if(zone) meta.push("📍 " + esc(zone));
+  if(zone) meta.push(`<a href="${esc(zoneHref)}" target="_blank" rel="noopener" style="color:#fff;font-weight:700;text-decoration:none">📍 ${esc(zone)}</a>`);
   if(LIVE_CFG.horarios) meta.push("🕒 " + esc(LIVE_CFG.horarios));
   $("#ftMeta").innerHTML = meta.join("<br>");
 
