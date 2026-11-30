@@ -620,9 +620,129 @@ footer p{font-size:14px;line-height:1.6}
 }
 .toast.on{opacity:1;transform:translate(-50%,0)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* ============================================================
+   INTRO SPLASH RH+ + MINIMIZACIÓN EXACTA AL LOGO DEL HEADER (FLIP)
+   ============================================================ */
+.rh-splash{
+  position:fixed;inset:0;z-index:9999;
+  display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(circle at 82% 85%,rgba(200,30,43,.45) 0%,rgba(200,30,43,.10) 34%,transparent 58%),
+             linear-gradient(135deg,#051A36 0%,#0B3568 58%,#0F5298 100%);
+  opacity:1;
+  transition:opacity .42s cubic-bezier(.22,1,.36,1),background-color .42s ease;
+  overflow:hidden;
+}
+.rh-splash.minimizing{
+  background:transparent;
+  pointer-events:none;
+}
+.rh-splash.done{
+  opacity:0;
+  pointer-events:none;
+  visibility:hidden;
+}
+.rh-splash-badge{
+  position:relative;
+  width:min(290px,68vw);
+  aspect-ratio:1/1;
+  border-radius:36px;
+  background:linear-gradient(135deg,#07264D 0%,#0B3568 62%,#0F5298 100%);
+  box-shadow:0 26px 64px rgba(3,16,38,.52),0 0 0 1px rgba(255,255,255,.16);
+  display:flex;align-items:center;justify-content:center;
+  padding:20px;
+  transform-origin:center center;
+  will-change:transform,border-radius,box-shadow;
+}
+.rh-splash-badge::after{
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background:radial-gradient(circle at 88% 88%,rgba(200,30,43,.52) 0%,rgba(200,30,43,.14) 38%,transparent 65%);
+}
+.rh-wordmark{
+  position:relative;z-index:2;
+  display:inline-flex;align-items:baseline;gap:2px;
+  font-family:'Barlow Condensed',Impact,sans-serif;
+  font-weight:800;color:#fff;line-height:.88;
+  font-size:clamp(92px,22vw,148px);
+  letter-spacing:-1px;
+  text-shadow:0 8px 24px rgba(0,0,0,.32);
+}
+.rh-sweep-wrap{
+  display:inline-block;
+  overflow:hidden;
+  vertical-align:baseline;
+  padding-bottom:4px;
+}
+.rh-letter{
+  display:inline-block;
+  transform:translateX(-115%);
+  opacity:0;
+  transition:transform .48s cubic-bezier(.16,1,.3,1),opacity .26s ease;
+  will-change:transform,opacity;
+}
+.rh-splash.play .rh-letter-r{
+  transform:translateX(0);
+  opacity:1;
+  transition-delay:.10s;
+}
+.rh-splash.play .rh-letter-h{
+  transform:translateX(0);
+  opacity:1;
+  transition-delay:.34s;
+}
+.rh-plus{
+  display:inline-block;
+  color:#FF4D5A;
+  transform:translateY(26px) scale(.55);
+  opacity:0;
+  transition:transform .54s cubic-bezier(.22,1.55,.36,1),opacity .24s ease,color .3s ease;
+  will-change:transform,opacity;
+  margin-left:2px;
+}
+.rh-splash.play .rh-plus{
+  transform:translateY(0) scale(1);
+  opacity:1;
+  transition-delay:.62s;
+}
+.rh-splash.minimizing .rh-plus{
+  color:#fff;
+  transition-delay:0s;
+}
+.rh-splash-skip{
+  position:fixed;right:18px;bottom:20px;z-index:10000;
+  background:rgba(255,255,255,.14);color:#E7F0FA;
+  border:1px solid rgba(255,255,255,.28);
+  padding:7px 14px;border-radius:999px;font-size:12px;font-weight:700;
+  backdrop-filter:blur(6px);transition:opacity .25s ease;
+}
+.rh-splash-skip:hover{background:rgba(255,255,255,.24)}
+.rh-splash.minimizing .rh-splash-skip,
+.rh-splash.done .rh-splash-skip{opacity:0;pointer-events:none}
+.brand-mark{opacity:0;transition:opacity .22s ease}
+body.rh-intro-done .brand-mark{opacity:1}
+@media(prefers-reduced-motion:reduce){
+  .rh-splash,.rh-splash-badge,.rh-letter,.rh-plus,.rh-splash-skip,.brand-mark{
+    transition:none!important;animation:none!important;
+  }
+  .rh-letter{transform:none!important;opacity:1!important}
+  .rh-plus{transform:none!important;opacity:1!important;color:#fff!important}
+}
+
 </style>
 </head>
 <body>
+<!-- Pantalla de bienvenida animada RH+ con minimización al logo del header -->
+<div class="rh-splash" id="rhSplash" aria-hidden="true">
+  <div class="rh-splash-badge" id="rhSplashBadge">
+    <span class="rh-wordmark" id="rhWordmark">
+      <span class="rh-sweep-wrap"><span class="rh-letter rh-letter-r">R</span></span>
+      <span class="rh-sweep-wrap"><span class="rh-letter rh-letter-h">H</span></span>
+      <span class="rh-plus" id="rhPlus">+</span>
+    </span>
+  </div>
+  <button type="button" class="rh-splash-skip" id="rhSkipIntro">Saltar</button>
+</div>
+
 
 <div class="topbar" id="topbar">Presupuestos sin cargo · Atención profesional · Trabajos con garantía · Bahía Blanca y alrededores</div>
 
@@ -1622,6 +1742,92 @@ async function init(){
 }
 
 init();
+
+/* ============================================================
+   CONTROL DE INTRO ANIMADA RH+ (R barrido -> H barrido -> + salto -> minimiza al logo)
+   ============================================================ */
+(function(){
+  const splash = document.getElementById("rhSplash");
+  const badge = document.getElementById("rhSplashBadge");
+  const wordmark = document.getElementById("rhWordmark");
+  const plusEl = document.getElementById("rhPlus");
+  const skipBtn = document.getElementById("rhSkipIntro");
+  const targetMark = document.querySelector("header .brand-mark");
+
+  if(!splash || !badge || !targetMark){
+    document.body.classList.add("rh-intro-done");
+    return;
+  }
+
+  const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let finished = false;
+  let minimizeTimer = null;
+  let cleanupTimer = null;
+
+  function completeIntro(){
+    if(finished) return;
+    finished = true;
+    clearTimeout(minimizeTimer);
+    clearTimeout(cleanupTimer);
+    document.body.classList.add("rh-intro-done");
+    splash.classList.add("done");
+    splash.setAttribute("aria-hidden", "true");
+  }
+
+  function minimizeToHeaderLogo(){
+    if(finished) return;
+    clearTimeout(minimizeTimer);
+    splash.classList.add("minimizing");
+
+    const rect = targetMark.getBoundingClientRect();
+    const cur = badge.getBoundingClientRect();
+    if(!rect.width || !rect.height || !cur.width || !cur.height){
+      completeIntro();
+      return;
+    }
+
+    const scaleX = rect.width / cur.width;
+    const scaleY = rect.height / cur.height;
+    const dx = (rect.left + rect.width / 2) - (cur.left + cur.width / 2);
+    const dy = (rect.top + rect.height / 2) - (cur.top + cur.height / 2);
+
+    // Ocultar suavemente "RH" durante el encogimiento para que quede el emblema limpio en su lugar exacto
+    const letters = wordmark ? wordmark.querySelectorAll(".rh-sweep-wrap") : [];
+    letters.forEach(el => {
+      el.style.transition = "max-width .35s ease, opacity .25s ease";
+      el.style.maxWidth = "0px";
+      el.style.opacity = "0";
+      el.style.overflow = "hidden";
+    });
+    if(plusEl){
+      plusEl.style.transition = "transform .48s cubic-bezier(.22,1,.36,1), font-size .48s cubic-bezier(.22,1,.36,1)";
+      plusEl.style.marginLeft = "0";
+    }
+
+    badge.style.transition = "transform .62s cubic-bezier(.22,1,.36,1), border-radius .62s cubic-bezier(.22,1,.36,1), box-shadow .45s ease";
+    badge.style.transform = `translate3d(${dx}px, ${dy}px, 0) scale(${scaleX}, ${scaleY})`;
+    badge.style.borderRadius = `${Math.round(12 / Math.max(scaleX, scaleY))}px`;
+    badge.style.boxShadow = "0 6px 14px rgba(11,53,104,.22)";
+
+    cleanupTimer = setTimeout(completeIntro, 650);
+  }
+
+  if(reduced){
+    completeIntro();
+    return;
+  }
+
+  skipBtn?.addEventListener("click", completeIntro);
+
+  requestAnimationFrame(() => {
+    requestAnimationFrame(() => {
+      splash.classList.add("play");
+      // R (~0.10s-0.58s) -> H (~0.34s-0.82s) -> + salto (~0.62s-1.16s) -> minimiza a las 1.42s
+      minimizeTimer = setTimeout(minimizeToHeaderLogo, 1420);
+    });
+  });
+})();
+
 </script>
 </body>
 </html>
