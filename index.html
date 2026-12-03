@@ -744,6 +744,7 @@ body.rh-intro-done .brand-mark{opacity:1}
 </div>
 
 
+<a href="#servicios" class="skip-link" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">Ir a los servicios</a>
 <div class="topbar" id="topbar">Presupuestos sin cargo · Atención profesional · Trabajos con garantía · Bahía Blanca y alrededores</div>
 
 <header>
@@ -1063,10 +1064,13 @@ body.rh-intro-done .brand-mark{opacity:1}
    (Archivo > Compartir > Publicar en la web > elegir pestaña > .csv)
    ============================================================ */
 const CONFIG = {
-  serviciosCsvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vTz6hLKET-QWx6b2ADkzckyab-eoEShhB3_HAE7pZ45GkQUbirIPA3B_kpoWOGQFhoGA-TvkpBEAk8n/pub?gid=0&single=true&output=csv",   // Pestaña "Servicios"
-  configCsvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vTz6hLKET-QWx6b2ADkzckyab-eoEShhB3_HAE7pZ45GkQUbirIPA3B_kpoWOGQFhoGA-TvkpBEAk8n/pub?gid=101&single=true&output=csv",      // Pestaña "Config"
-  trabajosCsvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vTz6hLKET-QWx6b2ADkzckyab-eoEShhB3_HAE7pZ45GkQUbirIPA3B_kpoWOGQFhoGA-TvkpBEAk8n/pub?gid=102&single=true&output=csv",    // Pestaña "Trabajos"
-  resenasFaqCsvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vTz6hLKET-QWx6b2ADkzckyab-eoEShhB3_HAE7pZ45GkQUbirIPA3B_kpoWOGQFhoGA-TvkpBEAk8n/pub?gid=103&single=true&output=csv",  // Pestaña "Resenas_y_FAQ"
+  // URL de Google Apps Script Web App (puente conectado al Google Sheet)
+  appsScriptUrl: "https://script.google.com/macros/s/AKfycby6GRQFqw1DcP_7pVUVd5IZvqUz2QqTwz0itsFUnfPxjBX1cPN-z0tfqP3dpglhpxh2kA/exec",
+  // Enlaces CSV desactivados/vacíos (se usa Apps Script)
+  serviciosCsvUrl: "",
+  configCsvUrl: "",
+  trabajosCsvUrl: "",
+  resenasFaqCsvUrl: "",
 
   // Valores de respaldo (se sobrescriben automáticamente al conectar la pestaña "Config")
   nombre_tienda: "RH+ SERVICIOS",
@@ -1381,7 +1385,7 @@ function tickPromo(){
 function renderRubroChips(){
   const rubros = ["Todos", ...new Set(services.map(s=>s.rubro).filter(Boolean))];
   $("#rubroChips").innerHTML = rubros.map(r=>
-    `<button type="button" class="chip${r===activeRubro?" on":""}" data-rubro="${esc(r)}" role="tab">${esc(r)}</button>`
+    `<button type="button" class="chip${r===activeRubro?" on":""}" data-rubro="${esc(r)}" role="tab" aria-selected="${r===activeRubro}">${esc(r)}</button>`
   ).join("");
 }
 
@@ -1677,12 +1681,30 @@ async function init(){
   applyConfig();
   setInterval(tickPromo, 1000);
 
-  const [cfgRows, srvRows, workRows, rfRows] = await Promise.all([
-    fetchCsv(CONFIG.configCsvUrl, []),
-    fetchCsv(CONFIG.serviciosCsvUrl, DEMO_SERVICIOS),
-    fetchCsv(CONFIG.trabajosCsvUrl, DEMO_TRABAJOS),
-    fetchCsv(CONFIG.resenasFaqCsvUrl, DEMO_RESENAS_FAQ)
-  ]);
+  let cfgRows = [], srvRows = DEMO_SERVICIOS, workRows = DEMO_TRABAJOS, rfRows = DEMO_RESENAS_FAQ;
+  let loadedViaScript = false;
+  if(CONFIG.appsScriptUrl){
+    try{
+      const res = await fetch(CONFIG.appsScriptUrl, {cache:"no-store"});
+      if(!res.ok) throw new Error(res.status);
+      const data = await res.json();
+      if(Array.isArray(data.config)) cfgRows = data.config;
+      if(Array.isArray(data.servicios) && data.servicios.length) srvRows = data.servicios;
+      if(Array.isArray(data.trabajos)) workRows = data.trabajos;
+      if(Array.isArray(data.resenas_y_faq)) rfRows = data.resenas_y_faq;
+      loadedViaScript = true;
+    }catch(e){
+      console.warn("Apps Script no disponible, paso a CSV directo", e);
+    }
+  }
+  if(!loadedViaScript){
+    [cfgRows, srvRows, workRows, rfRows] = await Promise.all([
+      fetchCsv(CONFIG.configCsvUrl, []),
+      fetchCsv(CONFIG.serviciosCsvUrl, DEMO_SERVICIOS),
+      fetchCsv(CONFIG.trabajosCsvUrl, DEMO_TRABAJOS),
+      fetchCsv(CONFIG.resenasFaqCsvUrl, DEMO_RESENAS_FAQ)
+    ]);
+  }
 
   for(const r of cfgRows){
     const key = String(r.clave ?? r.key ?? "").trim().toLowerCase();
